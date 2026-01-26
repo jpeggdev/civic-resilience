@@ -3,7 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import Callout from '../../../components/Callout.astro';
 ---
 
-<BaseLayout title="Election Protection" description="How to protect voting rights. Poll watching, election monitoring, and reporting irregularities.">
+<BaseLayout title="Election Protection" description="How to protect voting rights, understand constitutional election safeguards, and ensure every vote counts. Elections cannot be cancelled by presidential order.">
   <!-- Page Header -->
   <section class="bg-primary text-white py-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -16,135 +16,702 @@ import Callout from '../../../components/Callout.astro';
       </nav>
       <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Election Protection</h1>
       <p class="text-xl text-gray-200 max-w-3xl">
-        Free and fair elections are the foundation of democracy. Learn how to protect
-        voting rights and ensure every vote counts.
+        Free and fair elections are the foundation of democracy. Learn about constitutional
+        safeguards, your rights, and how to protect every vote.
       </p>
     </div>
   </section>
 
-  <!-- Your Voting Rights -->
+  <!-- Can Elections Be Cancelled? -->
+  <section class="py-12 bg-red-50">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6 text-red-800">Can Elections Be Cancelled?</h2>
+
+      <Callout type="warning" title="The Clear Constitutional Answer">
+        <strong>The President cannot cancel, postpone, or reschedule federal elections.</strong>
+        This is not a matter of debate among constitutional scholars.
+      </Callout>
+
+      <div class="mt-6 space-y-4">
+        <div class="bg-white rounded-lg border border-red-200 p-6">
+          <h3 class="font-semibold text-lg mb-4">Key Facts:</h3>
+          <ul class="space-y-3 text-text">
+            <li class="flex items-start">
+              <span class="text-red-600 font-bold mr-2">1.</span>
+              <span><strong>Only Congress sets the election date.</strong> The Presidential Election Day Act of 1845 established that presidential elections occur on the Tuesday following the first Monday in November. Only Congress can change this through new legislation.</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-red-600 font-bold mr-2">2.</span>
+              <span><strong>The President has no role in election administration.</strong> State and local officials administer elections, not federal executive branch officials.</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-red-600 font-bold mr-2">3.</span>
+              <span><strong>Constitutional term limits are absolute.</strong> The 20th Amendment states that presidential terms "shall end at noon on the 20th day of January." There is no exception for emergencies.</span>
+            </li>
+            <li class="flex items-start">
+              <span class="text-red-600 font-bold mr-2">4.</span>
+              <span><strong>No emergency powers apply.</strong> Congress has enacted over 100 statutes identifying special powers presidents may exercise during emergencies, but none include the power to cancel elections.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-red-200 p-6">
+          <h3 class="font-semibold text-lg mb-3">What Would Be Required to Delay an Election:</h3>
+          <ol class="list-decimal list-inside space-y-2 text-text-muted">
+            <li>Congress would need to pass new legislation amending the 1845 law</li>
+            <li>The president would need to sign it (or Congress override a veto)</li>
+            <li>Even then, constitutional limits still apply:
+              <ul class="list-disc list-inside ml-6 mt-2 text-sm">
+                <li>House members must be chosen "every second year" (Article I, Section 2)</li>
+                <li>Senators serve six-year terms (17th Amendment)</li>
+                <li>Presidential terms end on January 20 regardless of election timing</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Constitutional Framework -->
   <section class="py-12">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Constitutional Framework for Elections</h2>
+
+      <p class="text-text-muted mb-6">
+        The U.S. Constitution establishes a decentralized election system that distributes authority
+        across multiple branches and levels of government. This structure provides crucial safeguards
+        against any single entity controlling elections.
+      </p>
+
+      <div class="bg-surface rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Article I, Section 4 (Elections Clause)</h3>
+            <p class="text-text-muted italic">
+              "The Times, Places and Manner of holding Elections for Senators and Representatives,
+              shall be prescribed in each State by the Legislature thereof; but the Congress may at
+              any time by Law make or alter such Regulations."
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Article II, Section 1</h3>
+            <p class="text-text-muted">
+              Establishes that each state appoints presidential electors "in such Manner as the
+              Legislature thereof may direct."
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">12th Amendment</h3>
+            <p class="text-text-muted">
+              Governs the Electoral College process for electing the president and vice president.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">14th Amendment</h3>
+            <p class="text-text-muted">
+              Guarantees equal protection and due process, which courts have applied to voting rights.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">15th, 19th, 24th, and 26th Amendments</h3>
+            <p class="text-text-muted">
+              Prohibit denying voting rights based on race (15th), sex (19th), failure to pay poll
+              taxes (24th), and age for citizens 18 and older (26th).
+            </p>
+          </div>
+          <div class="p-6 bg-accent/5">
+            <h3 class="font-semibold text-lg mb-2 text-accent">20th Amendment (Critical)</h3>
+            <p class="text-text-muted">
+              <strong>Establishes that presidential terms end at noon on January 20 following an election,
+              regardless of circumstances.</strong> This is automatic and cannot be extended.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-6 bg-blue-50 rounded-lg p-6">
+        <h3 class="font-semibold text-lg mb-3">Why This Structure Matters:</h3>
+        <ul class="space-y-2 text-text">
+          <li><strong>No single point of failure:</strong> Over 10,000 local jurisdictions administer elections</li>
+          <li><strong>Multiple checks and balances:</strong> State legislatures, governors, courts, and Congress all have defined roles</li>
+          <li><strong>Resistance to federal overreach:</strong> The president has no constitutional role in administering elections</li>
+          <li><strong>Legal accountability:</strong> Federal and state courts can adjudicate election disputes</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Historical Precedents -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Historical Precedents: Elections During Crisis</h2>
+
+      <Callout type="info" title="America Has Never Cancelled a Federal Election">
+        Throughout more than 200 years of American history, federal elections have proceeded
+        despite civil war, pandemics, world wars, and every other crisis.
+      </Callout>
+
+      <div class="mt-8 space-y-6">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">The Civil War (1864)</h3>
+          <ul class="space-y-2 text-text-muted">
+            <li>The presidential election occurred during active combat</li>
+            <li>Abraham Lincoln was reelected while the nation was literally at war with itself</li>
+            <li>States within the Union passed laws enabling soldiers to vote by mail</li>
+            <li>Some predicted Lincoln would cancel elections to retain power; he did not</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">The Spanish Flu Pandemic (1918)</h3>
+          <ul class="space-y-2 text-text-muted">
+            <li>The midterm elections occurred during the deadliest pandemic in American history</li>
+            <li>675,000 Americans died from the flu</li>
+            <li>The pandemic peaked in October-November 1918, days before Election Day</li>
+            <li>Accommodations were made: single-file lines, mask requirements, dispersed voting</li>
+            <li>There was no discussion of postponement despite the catastrophic death toll</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">World War II (1944)</h3>
+          <ul class="space-y-2 text-text-muted">
+            <li>President Franklin Roosevelt quashed rumors about postponing elections</li>
+            <li>"All these people around town haven't read the Constitution. I have," FDR said</li>
+            <li>The Soldier Voting Act enabled military personnel to vote while deployed overseas</li>
+            <li>Elections proceeded despite global warfare</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">COVID-19 (2020)</h3>
+          <ul class="space-y-2 text-text-muted">
+            <li>Elections proceeded amid a global pandemic</li>
+            <li>States expanded mail voting and early voting options</li>
+            <li>Record turnout was achieved despite the health crisis</li>
+            <li>Demonstrated that elections can adapt to extraordinary circumstances</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="mt-6 p-4 bg-green-50 rounded-lg border border-green-200">
+        <p class="text-green-800 font-medium">
+          The historical record is clear: elections can be conducted safely even during existential crises.
+          Claims that emergencies require cancelling elections have no historical support.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Happens If President Refuses to Leave -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">What Happens If a President Refuses to Leave Office</h2>
+
+      <div class="bg-surface rounded-lg border border-border p-6 mb-6">
+        <h3 class="font-semibold text-lg mb-3">The 20th Amendment is Unambiguous:</h3>
+        <p class="text-text-muted italic mb-4">
+          Presidential and vice presidential terms "shall end at noon on the 20th day of January"
+          following an election year.
+        </p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3 text-accent">At Noon on January 20:</h3>
+          <ul class="space-y-3 text-text-muted">
+            <li><strong>The outgoing president becomes a private citizen.</strong> Their authority ends automatically, regardless of any claims or disputes.</li>
+            <li><strong>Presidential resources transfer immediately.</strong> Air Force One, the Secret Service protective detail (in its presidential capacity), the White House, and all powers of the office transfer to the newly inaugurated president.</li>
+            <li><strong>Military command transfers.</strong> The new president becomes Commander-in-Chief upon taking the oath. The outgoing president has no authority to order military action.</li>
+            <li><strong>The transition is automatic.</strong> As one former transition official explained: "The transition process is automated... the systematic things will happen whether he's a willing participant or not."</li>
+          </ul>
+        </div>
+
+        <div class="bg-red-50 rounded-lg border border-red-200 p-6">
+          <h3 class="font-semibold text-lg mb-3 text-red-800">If a President Physically Refuses to Leave:</h3>
+          <p class="text-text-muted mb-3">
+            <strong>The Secret Service would remove them.</strong> As one former official described:
+            "The Secret Service would escort him off, they would treat him like any old man who'd wandered on the property."
+          </p>
+          <p class="text-text-muted">
+            The newly inaugurated president, as the new Commander-in-Chief, would have authority to
+            direct the Secret Service or military to physically remove a trespasser from the White House.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">If No President Has Been Chosen by January 20:</h3>
+          <ol class="list-decimal list-inside space-y-2 text-text-muted">
+            <li>The 20th Amendment provides that if the president-elect "shall have failed to qualify, then the Vice President elect shall act as President until a President shall have qualified"</li>
+            <li>If neither has qualified, statutory succession begins with the Speaker of the House</li>
+            <li>There is no provision allowing an outgoing president to remain in office</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Electoral Count Reform Act -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">The Electoral Count Reform Act of 2022</h2>
+
+      <p class="text-text-muted mb-6">
+        Following the events of January 6, 2021, Congress passed the Electoral Count Reform and
+        Presidential Transition Improvement Act of 2022 (ECRA) to close loopholes in the 1887
+        Electoral Count Act. The law passed with strong bipartisan support: 68 senators voted
+        for the bill (48 Democrats, 2 Independents, 18 Republicans).
+      </p>
+
+      <div class="space-y-4">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-accent mb-2">1. Clarifies the Vice President's Role</h3>
+          <p class="text-text-muted">
+            The law explicitly states that the vice president's role in counting Electoral College
+            votes is purely ceremonial. The vice president cannot "solely determine, accept, reject
+            or otherwise adjudicate or resolve disputes over the proper certificate of ascertainment
+            of appointment of electors."
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-accent mb-2">2. Strengthens Governor Certification Authority</h3>
+          <ul class="list-disc list-inside space-y-1 text-text-muted">
+            <li>State governors (or another pre-designated state executive) are required to certify electors no later than six days before the Electoral College meets</li>
+            <li>Certificates issued by governors "shall be treated as conclusive in Congress"</li>
+            <li>This prevents state legislatures from submitting alternative slates of electors after Election Day</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-accent mb-2">3. Raises Objection Thresholds</h3>
+          <p class="text-text-muted">
+            Objecting to electoral votes now requires one-fifth of members of both the House and Senate.
+            Under the old law, only one member from each chamber was required. This makes frivolous
+            objections much harder to sustain.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-accent mb-2">4. Prevents Post-Election Rule Changes</h3>
+          <ul class="list-disc list-inside space-y-1 text-text-muted">
+            <li>States must appoint electors according to laws enacted before Election Day</li>
+            <li>Modifications to voting periods are only permitted for "extraordinary and catastrophic" events</li>
+            <li>Any such modifications must follow laws passed before voting began</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-accent mb-2">5. Establishes Expedited Judicial Review</h3>
+          <ul class="list-disc list-inside space-y-1 text-text-muted">
+            <li>Election disputes go to federal district courts in state capitals</li>
+            <li>Cases are heard by three-judge panels (two circuit judges, one district judge)</li>
+            <li>Appeals go directly to the Supreme Court on an expedited basis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Threats to Watch For -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Threats to Watch For</h2>
+
+      <div class="space-y-6">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Foreign Interference</h3>
+          <p class="text-text-muted mb-3">
+            <strong>Active Threat Actors:</strong> Russia (identified as the "most committed and capable threat"),
+            China (increasingly active in influence operations), and Iran (has conducted operations targeting U.S. elections).
+          </p>
+          <p class="text-text-muted mb-2"><strong>Tactics Used:</strong></p>
+          <ul class="list-disc list-inside space-y-1 text-text-muted text-sm">
+            <li>Creating inauthentic news websites mimicking legitimate media</li>
+            <li>Paying social media influencers to spread content</li>
+            <li>Using AI-generated content to create deepfakes and disinformation</li>
+            <li>Sending hoax bomb threats to polling locations</li>
+            <li>Creating false videos alleging election fraud</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Domestic Disinformation</h3>
+          <p class="text-text-muted mb-2"><strong>Common False Narratives:</strong></p>
+          <ul class="list-disc list-inside space-y-1 text-text-muted text-sm">
+            <li>Claims of widespread non-citizen voting (no evidence supports this)</li>
+            <li>Allegations of voting machine manipulation</li>
+            <li>False claims about mail ballot fraud</li>
+            <li>Manufactured "whistleblower" videos</li>
+            <li>AI-generated content designed to suppress voter turnout</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Election Subversion Attempts</h3>
+          <p class="text-text-muted mb-3">
+            Since 2020, state legislatures have introduced over 600 bills that could expose elections
+            to partisan manipulation. Sixty-two have become law in 28 states.
+          </p>
+          <ul class="list-disc list-inside space-y-1 text-text-muted text-sm">
+            <li>Bills giving legislators direct control over election outcomes</li>
+            <li>Bills requiring partisan "audits" that cast doubt on legitimate results</li>
+            <li>Bills shifting administration from nonpartisan officials to partisan actors</li>
+            <li>Bills attempting to empower legislatures to override voter choices</li>
+          </ul>
+          <p class="text-text-muted mt-3 text-sm">
+            <strong>Note:</strong> Certification is a mandatory, ministerial duty under state law.
+            Courts have consistently ruled that officials cannot refuse to certify.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Voter Suppression</h3>
+          <p class="text-text-muted mb-2"><strong>Watch for:</strong></p>
+          <ul class="list-disc list-inside space-y-1 text-text-muted text-sm">
+            <li>Last-minute changes to voting locations or hours</li>
+            <li>Aggressive voter roll purges</li>
+            <li>Strict ID requirements that disproportionately affect certain communities</li>
+            <li>Reduced polling locations in certain areas</li>
+            <li>Intimidation at polling places</li>
+            <li>Misinformation about voting requirements or dates</li>
+          </ul>
+        </div>
+
+        <div class="bg-yellow-50 rounded-lg border border-yellow-200 p-6">
+          <h3 class="font-semibold text-lg mb-3 text-yellow-800">Election Worker Intimidation</h3>
+          <p class="text-text-muted">
+            One in three election officials report feeling unsafe because of their job. Nearly one
+            in five list threats to their lives as a job-related concern. Fifteen states have passed
+            reforms since 2022 to protect election workers.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Your Voting Rights -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Your Rights as a Voter</h2>
+
       <Callout type="info" title="Know Your Voting Rights">
         Every eligible citizen has the right to vote and have their vote counted.
         If you face problems voting, you have options. Don't leave without casting a ballot.
       </Callout>
 
-      <div class="mt-8">
-        <h2 class="text-2xl font-bold mb-6">Your Rights as a Voter</h2>
-
-        <div class="bg-surface rounded-lg border border-border overflow-hidden">
-          <div class="divide-y divide-border">
-            <div class="p-6">
-              <h3 class="font-semibold text-lg mb-2">Right to Cast a Ballot</h3>
-              <p class="text-text-muted">
-                If you're in line when polls close, you have the right to vote. Stay in line.
-                If there are problems with your registration, you can cast a provisional ballot.
-              </p>
-            </div>
-            <div class="p-6">
-              <h3 class="font-semibold text-lg mb-2">Right to Assistance</h3>
-              <p class="text-text-muted">
-                If you need help due to disability or language barriers, you can bring someone
-                to help you (except your employer or union representative in most states).
-              </p>
-            </div>
-            <div class="p-6">
-              <h3 class="font-semibold text-lg mb-2">Right to a Secret Ballot</h3>
-              <p class="text-text-muted">
-                No one can require you to show your ballot or tell them how you voted.
-                Your vote is private.
-              </p>
-            </div>
-            <div class="p-6">
-              <h3 class="font-semibold text-lg mb-2">Right to Report Problems</h3>
-              <p class="text-text-muted">
-                If you experience or witness voter intimidation, long lines, or other problems,
-                you can report them to election protection hotlines.
-              </p>
-            </div>
+      <div class="mt-8 bg-white rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Right to Cast a Ballot</h3>
+            <p class="text-text-muted">
+              If you're in line when polls close, you have the right to vote. Stay in line.
+              If there are problems with your registration, you can cast a provisional ballot.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Right to Assistance</h3>
+            <p class="text-text-muted">
+              If you need help due to disability or language barriers, you can bring someone
+              to help you (except your employer or union representative in most states).
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Right to a Secret Ballot</h3>
+            <p class="text-text-muted">
+              No one can require you to show your ballot or tell them how you voted.
+              Your vote is private.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Right to Report Problems</h3>
+            <p class="text-text-muted">
+              If you experience or witness voter intimidation, long lines, or other problems,
+              you can report them to election protection hotlines.
+            </p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Get Involved -->
-  <section class="bg-surface py-12">
+  <!-- Become an Election Worker or Observer -->
+  <section class="py-12">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="text-2xl font-bold mb-6">Ways to Protect Elections</h2>
+      <h2 class="text-2xl font-bold mb-6">How to Become an Election Worker or Observer</h2>
+
+      <div class="bg-blue-50 rounded-lg p-6 mb-6">
+        <h3 class="font-semibold text-lg mb-2">Why Election Workers Matter</h3>
+        <p class="text-text-muted">
+          Poll workers are democracy's frontline workers. They check in voters, verify eligibility,
+          operate voting equipment, answer questions, troubleshoot problems, and ensure orderly,
+          fair elections. <strong>The country faces a poll worker shortage</strong> - your participation
+          directly strengthens democratic institutions.
+        </p>
+      </div>
 
       <div class="space-y-6">
         <div class="bg-white rounded-lg border border-border p-6">
-          <h3 class="font-semibold text-lg mb-3">Become a Poll Worker</h3>
-          <p class="text-text-muted mb-3">
-            Poll workers are essential to running elections. Many jurisdictions face shortages.
-            You'll be trained and often compensated.
-          </p>
-          <a href="https://www.eac.gov/voters/become-poll-worker" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Learn how to sign up →</a>
+          <h3 class="font-semibold text-lg mb-3">General Requirements</h3>
+          <p class="text-text-muted mb-3">Requirements vary by state but typically include:</p>
+          <ul class="list-disc list-inside space-y-1 text-text-muted">
+            <li>U.S. citizenship</li>
+            <li>Voter registration in the state (sometimes the specific county)</li>
+            <li>Age requirement (usually 18, though some states allow 16-17 year olds)</li>
+            <li>Completion of required training</li>
+            <li>No felony convictions (varies by state)</li>
+            <li>In some states, party affiliation requirements for balance</li>
+          </ul>
         </div>
 
         <div class="bg-white rounded-lg border border-border p-6">
-          <h3 class="font-semibold text-lg mb-3">Volunteer as an Election Observer</h3>
-          <p class="text-text-muted mb-3">
-            Nonpartisan election observers watch the voting process to ensure it's conducted
-            fairly. Organizations like the League of Women Voters train observers.
-          </p>
-          <a href="https://www.lwv.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Find your local League →</a>
+          <h3 class="font-semibold text-lg mb-3">How to Sign Up</h3>
+          <ul class="space-y-3 text-text-muted">
+            <li><strong>Contact your local election office directly</strong> - County clerk, board of elections, or registrar of voters</li>
+            <li><strong>Visit the U.S. Election Assistance Commission</strong> - <a href="https://www.eac.gov/voters/become-poll-worker" target="_blank" rel="noopener" class="text-accent hover:underline">eac.gov/voters/become-poll-worker</a></li>
+            <li><strong>Apply through Power the Polls</strong> - <a href="https://www.powerthepolls.org/" target="_blank" rel="noopener" class="text-accent hover:underline">powerthepolls.org</a> - A nonpartisan initiative to recruit poll workers</li>
+          </ul>
         </div>
 
         <div class="bg-white rounded-lg border border-border p-6">
-          <h3 class="font-semibold text-lg mb-3">Join an Election Protection Hotline</h3>
-          <p class="text-text-muted mb-3">
-            Volunteers staff hotlines that help voters navigate problems on Election Day.
-            Legal volunteers and non-lawyers both needed.
-          </p>
-          <a href="https://866ourvote.org/volunteer/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Volunteer with 866-OUR-VOTE →</a>
-        </div>
-
-        <div class="bg-white rounded-lg border border-border p-6">
-          <h3 class="font-semibold text-lg mb-3">Help Voters Get to the Polls</h3>
-          <p class="text-text-muted mb-3">
-            Offer rides to voters who need transportation. Help with voter registration drives.
-            Many organizations coordinate these efforts.
-          </p>
+          <h3 class="font-semibold text-lg mb-3">Election Observers</h3>
+          <p class="text-text-muted mb-3">Many states allow official poll watchers or election observers. Rules vary by state:</p>
+          <ul class="list-disc list-inside space-y-1 text-text-muted text-sm">
+            <li>Observers must typically be appointed by a political party or candidate</li>
+            <li>They must remain in designated observation areas</li>
+            <li>They cannot interact with voters unless requested</li>
+            <li>They cannot interfere with election operations</li>
+            <li>Observers who cause disturbances can be removed</li>
+          </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Reporting Problems -->
+  <!-- Election Protection Organizations -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Election Protection Organizations</h2>
+
+      <div class="space-y-4">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">Election Protection Coalition / 866-OUR-VOTE</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Run by the Lawyers' Committee for Civil Rights Under Law. Network of 200+ national, state,
+            and local partners with over 100 participating law firms. Assists over 100,000 voters each election cycle.
+          </p>
+          <a href="https://866ourvote.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">866ourvote.org</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">Brennan Center for Justice</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Nonpartisan law and policy organization at NYU Law. Leading research on election security,
+            voting rights, and democracy.
+          </p>
+          <a href="https://www.brennancenter.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">brennancenter.org</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">Campaign Legal Center</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Nonpartisan nonprofit focused on campaign finance and voting rights. Engages in litigation
+            and advocacy.
+          </p>
+          <a href="https://campaignlegal.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">campaignlegal.org</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">League of Women Voters</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Nearly 800 local and state leagues nationwide. Runs VOTE411.org voter information platform.
+            Provides election information in multiple languages.
+          </p>
+          <a href="https://www.lwv.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">lwv.org</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">Common Cause</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Nonpartisan citizen advocacy group. Works on voting rights, redistricting, and election
+            security. Active in all 50 states.
+          </p>
+          <a href="https://www.commoncause.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">commoncause.org</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">ACLU Voting Rights Project</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Has litigated over 300 voting rights cases since 1965. Challenges unconstitutional voting
+            restrictions.
+          </p>
+          <a href="https://www.aclu.org/issues/voting-rights" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">aclu.org/issues/voting-rights</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">Protect Democracy</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Nonpartisan organization preventing democratic decline. Publishes guides on election
+            subversion threats and tracks legislation affecting election integrity.
+          </p>
+          <a href="https://protectdemocracy.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">protectdemocracy.org</a>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-1">VoteRiders</h3>
+          <p class="text-text-muted text-sm mb-2">
+            Helps voters obtain required ID. National Voter ID Hotline: <strong>844-338-8743</strong>
+          </p>
+          <a href="https://www.voteriders.org/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">voteriders.org</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Hotlines -->
   <section class="py-12">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="text-2xl font-bold mb-6">Reporting Election Problems</h2>
+      <h2 class="text-2xl font-bold mb-6">Emergency Hotlines</h2>
 
       <div class="bg-accent/10 rounded-lg p-6 mb-6">
-        <h3 class="font-semibold text-accent mb-3">Election Protection Hotlines:</h3>
-        <ul class="space-y-2 text-text">
-          <li><strong>866-OUR-VOTE (866-687-8683)</strong> — English</li>
-          <li><strong>888-VE-Y-VOTA (888-839-8682)</strong> — Spanish</li>
-          <li><strong>888-API-VOTE (888-274-8683)</strong> — Asian languages</li>
-          <li><strong>844-YALLA-US (844-925-5287)</strong> — Arabic</li>
+        <h3 class="font-semibold text-accent mb-4">Election Protection Hotlines:</h3>
+        <ul class="space-y-3">
+          <li class="flex items-center">
+            <span class="bg-accent text-white px-3 py-1 rounded font-mono text-lg mr-4">866-OUR-VOTE</span>
+            <span class="text-text">(866-687-8683) - English</span>
+          </li>
+          <li class="flex items-center">
+            <span class="bg-accent text-white px-3 py-1 rounded font-mono text-lg mr-4">888-VE-Y-VOTA</span>
+            <span class="text-text">(888-839-8682) - Spanish</span>
+          </li>
+          <li class="flex items-center">
+            <span class="bg-accent text-white px-3 py-1 rounded font-mono text-lg mr-4">888-API-VOTE</span>
+            <span class="text-text">(888-274-8683) - Asian languages (Chinese, Vietnamese, Korean, Bengali, Hindi, Urdu, Tagalog)</span>
+          </li>
+          <li class="flex items-center">
+            <span class="bg-accent text-white px-3 py-1 rounded font-mono text-lg mr-4">844-YALLA-US</span>
+            <span class="text-text">(844-925-5287) - Arabic</span>
+          </li>
+          <li class="flex items-center">
+            <span class="bg-accent text-white px-3 py-1 rounded font-mono text-lg mr-4">301-818-VOTE</span>
+            <span class="text-text">(301-818-8683) - ASL Video</span>
+          </li>
         </ul>
       </div>
 
-      <div class="bg-warning-bg rounded-lg p-6">
+      <div class="bg-blue-50 rounded-lg p-6 mb-6">
+        <h3 class="font-semibold mb-3">Voter ID Help:</h3>
+        <p class="text-text">
+          <strong>VoteRiders:</strong> <span class="font-mono">844-338-8743</span>
+        </p>
+      </div>
+
+      <div class="bg-warning-bg rounded-lg p-6 mb-6">
         <h3 class="font-semibold text-warning mb-3">What to Report:</h3>
         <ul class="space-y-2 text-text">
-          <li>• Voter intimidation or harassment</li>
-          <li>• Being turned away despite being registered</li>
-          <li>• Excessively long wait times (over 30 minutes)</li>
-          <li>• Broken voting machines</li>
-          <li>• Misinformation being given to voters</li>
-          <li>• Campaigning inside the polling place</li>
-          <li>• Lack of language assistance or accessibility</li>
+          <li>Voter intimidation or harassment</li>
+          <li>Being turned away despite being registered</li>
+          <li>Excessively long wait times (over 30 minutes)</li>
+          <li>Broken voting machines</li>
+          <li>Misinformation being given to voters</li>
+          <li>Campaigning inside the polling place</li>
+          <li>Lack of language assistance or accessibility</li>
         </ul>
+      </div>
+
+      <div class="bg-red-50 rounded-lg p-6">
+        <h3 class="font-semibold text-red-800 mb-3">If You Witness Voter Intimidation or Threats:</h3>
+        <ol class="list-decimal list-inside space-y-2 text-text">
+          <li><strong>Document what you observe</strong> (if safe to do so)</li>
+          <li><strong>Report to poll workers</strong> and request they address the situation</li>
+          <li><strong>Call 866-OUR-VOTE</strong> for legal assistance</li>
+          <li><strong>Contact local law enforcement</strong> if there's an immediate safety threat</li>
+          <li><strong>Report to the FBI</strong> for federal election crimes: <a href="https://tips.fbi.gov/" target="_blank" rel="noopener" class="text-accent hover:underline">tips.fbi.gov</a> or 1-800-CALL-FBI</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- State-by-State Election Contacts -->
+  <section class="bg-surface py-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">State-by-State Election Office Contacts</h2>
+
+      <p class="text-text-muted mb-6">
+        Contact your state's election office for voter registration, polling locations,
+        and election information.
+      </p>
+
+      <div class="overflow-x-auto">
+        <table class="w-full bg-white rounded-lg border border-border text-sm">
+          <thead class="bg-gray-100">
+            <tr>
+              <th class="text-left p-3 font-semibold border-b border-border">State</th>
+              <th class="text-left p-3 font-semibold border-b border-border">Website</th>
+              <th class="text-left p-3 font-semibold border-b border-border">Phone</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border">
+            <tr><td class="p-3">Alabama</td><td class="p-3"><a href="https://sos.alabama.gov" target="_blank" rel="noopener" class="text-accent hover:underline">sos.alabama.gov</a></td><td class="p-3">(334) 242-7210</td></tr>
+            <tr><td class="p-3">Alaska</td><td class="p-3"><a href="https://elections.alaska.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.alaska.gov</a></td><td class="p-3">(907) 465-4611</td></tr>
+            <tr><td class="p-3">Arizona</td><td class="p-3"><a href="https://azsos.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">azsos.gov/elections</a></td><td class="p-3">(602) 542-4285</td></tr>
+            <tr><td class="p-3">Arkansas</td><td class="p-3"><a href="https://sos.arkansas.gov" target="_blank" rel="noopener" class="text-accent hover:underline">sos.arkansas.gov</a></td><td class="p-3">(501) 682-1010</td></tr>
+            <tr><td class="p-3">California</td><td class="p-3"><a href="https://sos.ca.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.ca.gov/elections</a></td><td class="p-3">(800) 345-VOTE</td></tr>
+            <tr><td class="p-3">Colorado</td><td class="p-3"><a href="https://sos.state.co.us/pubs/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.state.co.us/pubs/elections</a></td><td class="p-3">(303) 894-2200</td></tr>
+            <tr><td class="p-3">Connecticut</td><td class="p-3"><a href="https://portal.ct.gov/sots" target="_blank" rel="noopener" class="text-accent hover:underline">portal.ct.gov/sots</a></td><td class="p-3">(860) 509-6100</td></tr>
+            <tr><td class="p-3">Delaware</td><td class="p-3"><a href="https://elections.delaware.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.delaware.gov</a></td><td class="p-3">(302) 739-4277</td></tr>
+            <tr><td class="p-3">Florida</td><td class="p-3"><a href="https://dos.fl.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">dos.fl.gov/elections</a></td><td class="p-3">(850) 245-6200</td></tr>
+            <tr><td class="p-3">Georgia</td><td class="p-3"><a href="https://sos.ga.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.ga.gov/elections</a></td><td class="p-3">(404) 656-2881</td></tr>
+            <tr><td class="p-3">Hawaii</td><td class="p-3"><a href="https://elections.hawaii.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.hawaii.gov</a></td><td class="p-3">(808) 453-8683</td></tr>
+            <tr><td class="p-3">Idaho</td><td class="p-3"><a href="https://sos.idaho.gov/elect" target="_blank" rel="noopener" class="text-accent hover:underline">sos.idaho.gov/elect</a></td><td class="p-3">(208) 334-2852</td></tr>
+            <tr><td class="p-3">Illinois</td><td class="p-3"><a href="https://elections.il.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.il.gov</a></td><td class="p-3">(217) 782-4141</td></tr>
+            <tr><td class="p-3">Indiana</td><td class="p-3"><a href="https://in.gov/sos/elections" target="_blank" rel="noopener" class="text-accent hover:underline">in.gov/sos/elections</a></td><td class="p-3">(317) 232-6531</td></tr>
+            <tr><td class="p-3">Iowa</td><td class="p-3"><a href="https://sos.iowa.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.iowa.gov/elections</a></td><td class="p-3">(515) 281-0145</td></tr>
+            <tr><td class="p-3">Kansas</td><td class="p-3"><a href="https://sos.ks.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.ks.gov/elections</a></td><td class="p-3">(785) 296-4561</td></tr>
+            <tr><td class="p-3">Kentucky</td><td class="p-3"><a href="https://elect.ky.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elect.ky.gov</a></td><td class="p-3">(502) 564-3490</td></tr>
+            <tr><td class="p-3">Louisiana</td><td class="p-3"><a href="https://sos.la.gov/ElectionsAndVoting" target="_blank" rel="noopener" class="text-accent hover:underline">sos.la.gov/ElectionsAndVoting</a></td><td class="p-3">(225) 922-0900</td></tr>
+            <tr><td class="p-3">Maine</td><td class="p-3"><a href="https://maine.gov/sos/cec/elec" target="_blank" rel="noopener" class="text-accent hover:underline">maine.gov/sos/cec/elec</a></td><td class="p-3">(207) 624-7736</td></tr>
+            <tr><td class="p-3">Maryland</td><td class="p-3"><a href="https://elections.maryland.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.maryland.gov</a></td><td class="p-3">(410) 269-2840</td></tr>
+            <tr><td class="p-3">Massachusetts</td><td class="p-3"><a href="https://sec.state.ma.us/ele" target="_blank" rel="noopener" class="text-accent hover:underline">sec.state.ma.us/ele</a></td><td class="p-3">(617) 727-2828</td></tr>
+            <tr><td class="p-3">Michigan</td><td class="p-3"><a href="https://michigan.gov/sos/elections" target="_blank" rel="noopener" class="text-accent hover:underline">michigan.gov/sos/elections</a></td><td class="p-3">(517) 335-3234</td></tr>
+            <tr><td class="p-3">Minnesota</td><td class="p-3"><a href="https://sos.state.mn.us/elections-voting" target="_blank" rel="noopener" class="text-accent hover:underline">sos.state.mn.us/elections-voting</a></td><td class="p-3">(651) 215-1440</td></tr>
+            <tr><td class="p-3">Mississippi</td><td class="p-3"><a href="https://sos.ms.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.ms.gov/elections</a></td><td class="p-3">(601) 359-1350</td></tr>
+            <tr><td class="p-3">Missouri</td><td class="p-3"><a href="https://sos.mo.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.mo.gov/elections</a></td><td class="p-3">(573) 751-2301</td></tr>
+            <tr><td class="p-3">Montana</td><td class="p-3"><a href="https://sosmt.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sosmt.gov/elections</a></td><td class="p-3">(406) 444-2034</td></tr>
+            <tr><td class="p-3">Nebraska</td><td class="p-3"><a href="https://sos.nebraska.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.nebraska.gov/elections</a></td><td class="p-3">(402) 471-2555</td></tr>
+            <tr><td class="p-3">Nevada</td><td class="p-3"><a href="https://nvsos.gov/sos/elections" target="_blank" rel="noopener" class="text-accent hover:underline">nvsos.gov/sos/elections</a></td><td class="p-3">(775) 684-5705</td></tr>
+            <tr><td class="p-3">New Hampshire</td><td class="p-3"><a href="https://sos.nh.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.nh.gov/elections</a></td><td class="p-3">(603) 271-3242</td></tr>
+            <tr><td class="p-3">New Jersey</td><td class="p-3"><a href="https://state.nj.us/state/elections" target="_blank" rel="noopener" class="text-accent hover:underline">state.nj.us/state/elections</a></td><td class="p-3">(877) NJ-VOTER</td></tr>
+            <tr><td class="p-3">New Mexico</td><td class="p-3"><a href="https://sos.state.nm.us/voting-and-elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.state.nm.us/voting-and-elections</a></td><td class="p-3">(505) 827-3600</td></tr>
+            <tr><td class="p-3">New York</td><td class="p-3"><a href="https://elections.ny.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.ny.gov</a></td><td class="p-3">(518) 473-5086</td></tr>
+            <tr><td class="p-3">North Carolina</td><td class="p-3"><a href="https://ncsbe.gov" target="_blank" rel="noopener" class="text-accent hover:underline">ncsbe.gov</a></td><td class="p-3">(919) 814-0700</td></tr>
+            <tr><td class="p-3">North Dakota</td><td class="p-3"><a href="https://sos.nd.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.nd.gov/elections</a></td><td class="p-3">(800) 352-0867</td></tr>
+            <tr><td class="p-3">Ohio</td><td class="p-3"><a href="https://ohiosos.gov/elections-voting" target="_blank" rel="noopener" class="text-accent hover:underline">ohiosos.gov/elections-voting</a></td><td class="p-3">(877) 767-6446</td></tr>
+            <tr><td class="p-3">Oklahoma</td><td class="p-3"><a href="https://ok.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">ok.gov/elections</a></td><td class="p-3">(405) 521-2391</td></tr>
+            <tr><td class="p-3">Oregon</td><td class="p-3"><a href="https://sos.oregon.gov/voting" target="_blank" rel="noopener" class="text-accent hover:underline">sos.oregon.gov/voting</a></td><td class="p-3">(503) 986-1518</td></tr>
+            <tr><td class="p-3">Pennsylvania</td><td class="p-3"><a href="https://vote.pa.gov" target="_blank" rel="noopener" class="text-accent hover:underline">vote.pa.gov</a></td><td class="p-3">(717) 787-5280</td></tr>
+            <tr><td class="p-3">Rhode Island</td><td class="p-3"><a href="https://elections.ri.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.ri.gov</a></td><td class="p-3">(401) 222-2345</td></tr>
+            <tr><td class="p-3">South Carolina</td><td class="p-3"><a href="https://scvotes.gov" target="_blank" rel="noopener" class="text-accent hover:underline">scvotes.gov</a></td><td class="p-3">(803) 734-9060</td></tr>
+            <tr><td class="p-3">South Dakota</td><td class="p-3"><a href="https://sdsos.gov/elections-voting" target="_blank" rel="noopener" class="text-accent hover:underline">sdsos.gov/elections-voting</a></td><td class="p-3">(605) 773-3537</td></tr>
+            <tr><td class="p-3">Tennessee</td><td class="p-3"><a href="https://sos.tn.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.tn.gov/elections</a></td><td class="p-3">(877) 850-4959</td></tr>
+            <tr><td class="p-3">Texas</td><td class="p-3"><a href="https://sos.state.tx.us/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.state.tx.us/elections</a></td><td class="p-3">(800) 252-8683</td></tr>
+            <tr><td class="p-3">Utah</td><td class="p-3"><a href="https://vote.utah.gov" target="_blank" rel="noopener" class="text-accent hover:underline">vote.utah.gov</a></td><td class="p-3">(801) 538-1041</td></tr>
+            <tr><td class="p-3">Vermont</td><td class="p-3"><a href="https://sos.vermont.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.vermont.gov/elections</a></td><td class="p-3">(802) 828-2363</td></tr>
+            <tr><td class="p-3">Virginia</td><td class="p-3"><a href="https://elections.virginia.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.virginia.gov</a></td><td class="p-3">(804) 864-8901</td></tr>
+            <tr><td class="p-3">Washington</td><td class="p-3"><a href="https://sos.wa.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.wa.gov/elections</a></td><td class="p-3">(360) 902-4180</td></tr>
+            <tr><td class="p-3">West Virginia</td><td class="p-3"><a href="https://sos.wv.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.wv.gov/elections</a></td><td class="p-3">(304) 558-6000</td></tr>
+            <tr><td class="p-3">Wisconsin</td><td class="p-3"><a href="https://elections.wi.gov" target="_blank" rel="noopener" class="text-accent hover:underline">elections.wi.gov</a></td><td class="p-3">(608) 266-8005</td></tr>
+            <tr><td class="p-3">Wyoming</td><td class="p-3"><a href="https://sos.wyo.gov/elections" target="_blank" rel="noopener" class="text-accent hover:underline">sos.wyo.gov/elections</a></td><td class="p-3">(307) 777-5860</td></tr>
+            <tr class="bg-gray-50"><td class="p-3 font-semibold">Washington, DC</td><td class="p-3"><a href="https://dcboe.org" target="_blank" rel="noopener" class="text-accent hover:underline">dcboe.org</a></td><td class="p-3">(202) 727-2525</td></tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
 
   <!-- Before Election Day -->
-  <section class="bg-surface py-12">
+  <section class="py-12">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="text-2xl font-bold mb-6">Before Election Day</h2>
 
@@ -154,9 +721,9 @@ import Callout from '../../../components/Callout.astro';
             <h3 class="font-semibold text-lg mb-2">Verify Your Registration</h3>
             <p class="text-text-muted">
               Check your registration status well before the election. Note your polling place
-              and hours. Some states have moved to vote centers — know your options.
+              and hours. Some states have moved to vote centers - know your options.
             </p>
-            <a href="https://www.vote.org/am-i-registered-to-vote/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Check your registration →</a>
+            <a href="https://www.vote.org/am-i-registered-to-vote/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Check your registration</a>
           </div>
           <div class="p-6">
             <h3 class="font-semibold text-lg mb-2">Know ID Requirements</h3>
@@ -164,7 +731,7 @@ import Callout from '../../../components/Callout.astro';
               ID requirements vary by state. Know what's required in your state and have
               it ready. If you don't have the required ID, know your provisional ballot rights.
             </p>
-            <a href="https://www.vote.org/voter-id-laws/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Check your state's requirements →</a>
+            <a href="https://www.vote.org/voter-id-laws/" target="_blank" rel="noopener" class="text-accent hover:underline text-sm">Check your state's requirements</a>
           </div>
           <div class="p-6">
             <h3 class="font-semibold text-lg mb-2">Make a Voting Plan</h3>
@@ -173,24 +740,68 @@ import Callout from '../../../components/Callout.astro';
               who make specific plans are more likely to vote.
             </p>
           </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Understand Your Options</h3>
+            <p class="text-text-muted">
+              Know your state's early voting and absentee/mail voting options. Many states
+              allow no-excuse absentee voting.
+            </p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Resources -->
-  <section class="py-12">
+  <section class="bg-surface py-12">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="text-2xl font-bold mb-6">Resources</h2>
+      <h2 class="text-2xl font-bold mb-6">Additional Resources</h2>
 
       <div class="prose max-w-none">
         <ul>
-          <li><a href="https://www.vote.org/" target="_blank" rel="noopener">Vote.org</a> — Registration, polling place lookup, and voter tools</li>
-          <li><a href="https://866ourvote.org/" target="_blank" rel="noopener">866-OUR-VOTE</a> — Election Protection coalition</li>
-          <li><a href="https://www.lwv.org/" target="_blank" rel="noopener">League of Women Voters</a> — Nonpartisan voter education</li>
-          <li><a href="https://www.brennancenter.org/issues/ensure-every-american-can-vote" target="_blank" rel="noopener">Brennan Center</a> — Voting rights research and advocacy</li>
-          <li><a href="https://www.eac.gov/" target="_blank" rel="noopener">Election Assistance Commission</a> — Official federal election resources</li>
+          <li><a href="https://www.vote.org/" target="_blank" rel="noopener">Vote.org</a> - Registration, polling place lookup, and voter tools</li>
+          <li><a href="https://866ourvote.org/" target="_blank" rel="noopener">866-OUR-VOTE</a> - Election Protection coalition</li>
+          <li><a href="https://www.lwv.org/" target="_blank" rel="noopener">League of Women Voters</a> - Nonpartisan voter education</li>
+          <li><a href="https://www.brennancenter.org/issues/ensure-every-american-can-vote" target="_blank" rel="noopener">Brennan Center</a> - Voting rights research and advocacy</li>
+          <li><a href="https://www.eac.gov/" target="_blank" rel="noopener">Election Assistance Commission</a> - Official federal election resources</li>
+          <li><a href="https://www.vote411.org/" target="_blank" rel="noopener">VOTE411</a> - Personalized voting information from the League of Women Voters</li>
+          <li><a href="https://www.powerthepolls.org/" target="_blank" rel="noopener">Power the Polls</a> - Sign up to be a poll worker</li>
+          <li><a href="https://www.verifiedvoting.org/" target="_blank" rel="noopener">Verified Voting</a> - Election technology and security</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Takeaways -->
+  <section class="py-12 bg-primary text-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6 text-white">Key Takeaways</h2>
+
+      <div class="space-y-4">
+        <div class="flex items-start">
+          <span class="bg-white text-primary font-bold rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">1</span>
+          <p><strong>Elections cannot be unilaterally cancelled.</strong> The president has no constitutional authority to stop federal elections.</p>
+        </div>
+        <div class="flex items-start">
+          <span class="bg-white text-primary font-bold rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">2</span>
+          <p><strong>The system is decentralized by design.</strong> Over 10,000 local jurisdictions administer elections, making nationwide manipulation extremely difficult.</p>
+        </div>
+        <div class="flex items-start">
+          <span class="bg-white text-primary font-bold rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">3</span>
+          <p><strong>Historical precedent is clear.</strong> America has held elections during civil war, pandemic, world wars, and every other crisis in its history.</p>
+        </div>
+        <div class="flex items-start">
+          <span class="bg-white text-primary font-bold rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">4</span>
+          <p><strong>Legal safeguards exist.</strong> The Electoral Count Reform Act, state laws, and constitutional provisions provide multiple layers of protection.</p>
+        </div>
+        <div class="flex items-start">
+          <span class="bg-white text-primary font-bold rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">5</span>
+          <p><strong>Citizen engagement matters.</strong> Becoming a poll worker, observing elections, supporting election protection organizations, and staying informed are all ways to strengthen democratic institutions.</p>
+        </div>
+        <div class="flex items-start">
+          <span class="bg-white text-primary font-bold rounded-full w-8 h-8 flex items-center justify-center mr-4 flex-shrink-0">6</span>
+          <p><strong>Help is available.</strong> Election protection hotlines, legal organizations, and state officials are resources for voters facing problems.</p>
+        </div>
       </div>
     </div>
   </section>
