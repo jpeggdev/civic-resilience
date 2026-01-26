@@ -1,0 +1,7 @@
+# Robots.txt for civic-resilience.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://civic-resilience.com/sitemap-index.xml

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" fill="none">
+  <!-- Background -->
+  <rect width="180" height="180" fill="#1E3A5F"/>
+
+  <!-- Shield icon -->
+  <g transform="translate(40, 35)">
+    <path d="M50 10 L90 30 L90 65 C90 90 72 110 50 120 C28 110 10 90 10 65 L10 30 L50 10Z" fill="none" stroke="#2DD4BF" stroke-width="6"/>
+    <path d="M32 60 L45 73 L68 50" fill="none" stroke="#2DD4BF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

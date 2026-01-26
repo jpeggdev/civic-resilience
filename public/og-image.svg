@@ -1,0 +1,58 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#1E3A5F"/>
+
+  <!-- Subtle pattern overlay -->
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#2A4A70" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#grid)" opacity="0.3"/>
+
+  <!-- Accent bar at top -->
+  <rect width="1200" height="8" fill="#2DD4BF"/>
+
+  <!-- Main content area -->
+  <g transform="translate(80, 160)">
+    <!-- Icon/Shield -->
+    <g transform="translate(0, 0)">
+      <circle cx="50" cy="50" r="50" fill="#2DD4BF" opacity="0.15"/>
+      <path d="M50 15 L85 35 L85 65 C85 85 70 100 50 110 C30 100 15 85 15 65 L15 35 L50 15Z" fill="none" stroke="#2DD4BF" stroke-width="3"/>
+      <path d="M35 55 L45 65 L65 45" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Title -->
+    <text x="130" y="45" fill="white" font-family="Inter, system-ui, sans-serif" font-size="52" font-weight="700">Civic Resilience Guide</text>
+
+    <!-- Tagline -->
+    <text x="130" y="95" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="400">Know Your Rights. Protect Your Community.</text>
+  </g>
+
+  <!-- Description -->
+  <text x="80" y="340" fill="#CBD5E1" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="400">
+    <tspan x="80" dy="0">A nonpartisan resource for understanding constitutional rights,</tspan>
+    <tspan x="80" dy="36">civic engagement, and community support.</tspan>
+  </text>
+
+  <!-- Bottom section with topics -->
+  <g transform="translate(80, 460)">
+    <rect x="0" y="0" width="200" height="40" rx="20" fill="#2DD4BF" opacity="0.15"/>
+    <text x="100" y="27" fill="#2DD4BF" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Know Your Rights</text>
+
+    <rect x="220" y="0" width="160" height="40" rx="20" fill="#2DD4BF" opacity="0.15"/>
+    <text x="300" y="27" fill="#2DD4BF" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Take Action</text>
+
+    <rect x="400" y="0" width="200" height="40" rx="20" fill="#2DD4BF" opacity="0.15"/>
+    <text x="500" y="27" fill="#2DD4BF" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Protect Democracy</text>
+
+    <rect x="620" y="0" width="160" height="40" rx="20" fill="#2DD4BF" opacity="0.15"/>
+    <text x="700" y="27" fill="#2DD4BF" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Community</text>
+  </g>
+
+  <!-- URL -->
+  <text x="80" y="580" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="400">civic-resilience.com</text>
+
+  <!-- Accent bar at bottom -->
+  <rect y="622" width="1200" height="8" fill="#2DD4BF"/>
+</svg>
