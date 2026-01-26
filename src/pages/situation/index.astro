@@ -1,6 +1,16 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
 import Callout from '../../components/Callout.astro';
+
+const situationTopics = [
+  {
+    title: 'Situation Assessment',
+    description: 'Evaluate your current situation. A practical framework for understanding risks and planning responses.',
+    href: '/situation/assessment/',
+    icon: '🔍',
+  },
+];
 ---
 
 <BaseLayout title="Current Situation" description="Verified information about current events. What we know, what's disputed, and ongoing developments.">
@@ -28,6 +38,23 @@ import Callout from '../../components/Callout.astro';
         We update as situations develop and correct errors promptly. All claims are sourced.
         Last reviewed: January 2026.
       </Callout>
+    </div>
+  </section>
+
+  <!-- Tools -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Assessment Tools</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {situationTopics.map((topic) => (
+          <Card
+            title={topic.title}
+            description={topic.description}
+            href={topic.href}
+            icon={topic.icon}
+          />
+        ))}
+      </div>
     </div>
   </section>
 

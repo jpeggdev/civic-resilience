@@ -1,6 +1,22 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
 import Callout from '../../components/Callout.astro';
+
+const supportTopics = [
+  {
+    title: 'Support Whistleblowers',
+    description: 'How to safely report wrongdoing. Legal protections, secure channels, and what to expect.',
+    href: '/support/whistleblowers/',
+    icon: '🔔',
+  },
+  {
+    title: 'Mental Health',
+    description: 'Maintaining well-being during difficult times. Resources for activists, communities, and everyone affected.',
+    href: '/support/mental-health/',
+    icon: '🧠',
+  },
+];
 ---
 
 <BaseLayout title="Support This Resource" description="Help keep the Civic Resilience Guide free and available for everyone.">
@@ -23,6 +39,23 @@ import Callout from '../../components/Callout.astro';
         always be free to access. Support helps us keep it that way while improving
         and expanding the content.
       </Callout>
+    </div>
+  </section>
+
+  <!-- Support Topics -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Support Resources</h2>
+      <div class="grid grid-cols-1 gap-6">
+        {supportTopics.map((topic) => (
+          <Card
+            title={topic.title}
+            description={topic.description}
+            href={topic.href}
+            icon={topic.icon}
+          />
+        ))}
+      </div>
     </div>
   </section>
 
