@@ -1,0 +1,176 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Callout from '../../components/Callout.astro';
+---
+
+<BaseLayout title="Current Situation" description="Verified information about current events. What we know, what's disputed, and ongoing developments.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Current Situation</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Current Situation</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        Verified information about current events affecting civil liberties and democracy.
+        We distinguish between what's confirmed, what's disputed, and what's developing.
+      </p>
+    </div>
+  </section>
+
+  <!-- Disclaimer -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="warning" title="About This Section">
+        This page provides factual information about current events, not predictions or speculation.
+        We update as situations develop and correct errors promptly. All claims are sourced.
+        Last reviewed: January 2026.
+      </Callout>
+    </div>
+  </section>
+
+  <!-- How to Stay Informed -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Staying Informed</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-accent/10 rounded-lg p-6">
+          <h3 class="font-semibold text-accent mb-3">Reliable Sources</h3>
+          <ul class="space-y-2 text-text">
+            <li>• Major news organizations with editorial standards</li>
+            <li>• Court documents and official filings (PACER)</li>
+            <li>• Government websites (.gov) for official actions</li>
+            <li>• Academic and legal analysis from experts</li>
+            <li>• Established civil liberties organizations</li>
+          </ul>
+        </div>
+
+        <div class="bg-warning-bg rounded-lg p-6">
+          <h3 class="font-semibold text-warning mb-3">Red Flags for Misinformation</h3>
+          <ul class="space-y-2 text-text">
+            <li>• No named sources or citations</li>
+            <li>• Emotional language designed to provoke outrage</li>
+            <li>• Claims that can't be verified elsewhere</li>
+            <li>• Screenshots without context or dates</li>
+            <li>• "They don't want you to know this"</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Areas to Watch -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Key Areas</h2>
+
+      <div class="space-y-6">
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Immigration Enforcement</h3>
+          <p class="text-text-muted mb-4">
+            Policies and enforcement practices affecting immigrant communities. Your constitutional
+            rights apply regardless of immigration status.
+          </p>
+          <a href="/know-your-rights/" class="text-accent hover:underline">Know Your Rights →</a>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Voting & Elections</h3>
+          <p class="text-text-muted mb-4">
+            Changes to voting laws, election administration, and voter access across states.
+          </p>
+          <a href="/protect-democracy/elections/" class="text-accent hover:underline">Election Protection →</a>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Court Cases</h3>
+          <p class="text-text-muted mb-4">
+            Significant legal challenges affecting civil liberties, from district courts to the Supreme Court.
+          </p>
+          <a href="/protect-democracy/legal-pathways/" class="text-accent hover:underline">Legal Pathways →</a>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Press Freedom</h3>
+          <p class="text-text-muted mb-4">
+            Developments affecting journalists, access to information, and media independence.
+          </p>
+          <a href="/protect-democracy/free-press/" class="text-accent hover:underline">Free Press →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fact-Checking Resources -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Fact-Checking Resources</h2>
+
+      <div class="prose max-w-none">
+        <p class="text-text-muted mb-4">
+          Before sharing news, verify it with established fact-checkers:
+        </p>
+        <ul>
+          <li><a href="https://www.snopes.com/" target="_blank" rel="noopener">Snopes</a> — Longest-running fact-checking site</li>
+          <li><a href="https://www.factcheck.org/" target="_blank" rel="noopener">FactCheck.org</a> — Nonpartisan, from the Annenberg Public Policy Center</li>
+          <li><a href="https://www.politifact.com/" target="_blank" rel="noopener">PolitiFact</a> — Pulitzer Prize-winning fact-checking</li>
+          <li><a href="https://apnews.com/APFactCheck" target="_blank" rel="noopener">AP Fact Check</a> — From the Associated Press</li>
+          <li><a href="https://www.reuters.com/fact-check" target="_blank" rel="noopener">Reuters Fact Check</a> — Global fact-checking from Reuters</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You Can Do -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Responding to Current Events</h2>
+
+      <div class="bg-surface rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Stay Calm and Informed</h3>
+            <p class="text-text-muted">
+              Anxiety and outrage can lead to poor decisions. Take time to verify information
+              and think strategically before acting.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Know Your Rights</h3>
+            <p class="text-text-muted">
+              Constitutional protections don't disappear during crises. Understanding your
+              rights helps you protect yourself and others.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Connect with Community</h3>
+            <p class="text-text-muted">
+              Isolated individuals are vulnerable. Build relationships with neighbors,
+              join organizations, and create support networks.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Take Effective Action</h3>
+            <p class="text-text-muted">
+              Focus on actions that make a difference: contacting representatives, supporting
+              affected communities, participating in elections, and sustained civic engagement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Stay Updated">
+        Bookmark this page for updates. For immediate alerts, follow established news organizations
+        and civil liberties groups on your preferred platform.
+      </Callout>
+    </div>
+  </section>
+</BaseLayout>

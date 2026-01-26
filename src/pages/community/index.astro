@@ -1,0 +1,231 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
+import Callout from '../../components/Callout.astro';
+
+const resources = [
+  {
+    title: 'Mutual Aid Networks',
+    description: 'Find or start a mutual aid group in your community. How neighbors help neighbors with food, housing, and support.',
+    href: '/community/mutual-aid/',
+    icon: '🤲',
+  },
+  {
+    title: 'Rapid Response',
+    description: 'Community rapid response protocols. How to organize when neighbors need immediate support.',
+    href: '/community/rapid-response/',
+    icon: '🚨',
+  },
+  {
+    title: 'Know Your Neighbors',
+    description: 'Building community resilience starts with knowing who lives around you. Resources for neighborhood organizing.',
+    href: '/community/neighbors/',
+    icon: '🏘️',
+  },
+  {
+    title: 'Support Vulnerable Communities',
+    description: 'How to be an ally to immigrants, refugees, and others who may face heightened risks.',
+    href: '/community/allyship/',
+    icon: '🛡️',
+  },
+];
+
+const mutualAidPrinciples = [
+  {
+    title: 'Solidarity, Not Charity',
+    description: 'Mutual aid is about people helping each other as equals, not a hierarchy of givers and receivers.',
+  },
+  {
+    title: 'Meet Real Needs',
+    description: 'Ask what people actually need rather than assuming. Listen to the community.',
+  },
+  {
+    title: 'Build Power Together',
+    description: 'Mutual aid builds relationships and community power that last beyond any single crisis.',
+  },
+  {
+    title: 'Everyone Has Something to Give',
+    description: 'Time, skills, connections, and care are all valuable contributions.',
+  },
+];
+---
+
+<BaseLayout title="Community Resources" description="Mutual aid networks, rapid response guides, and ways to support your neighbors and community.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Community</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Community Resources</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        Strong communities protect each other. Learn how to build networks of mutual support
+        that help neighbors thrive in good times and weather difficult ones.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Community Is Protection">
+        Research consistently shows that connected communities are more resilient.
+        When neighbors know and trust each other, they can respond faster to crises
+        and support each other in ways institutions cannot.
+      </Callout>
+    </div>
+  </section>
+
+  <!-- Resource Cards -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Getting Started</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {resources.map((resource) => (
+          <Card
+            title={resource.title}
+            description={resource.description}
+            href={resource.href}
+            icon={resource.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Mutual Aid Principles -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Principles of Mutual Aid</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {mutualAidPrinciples.map((principle) => (
+          <div class="bg-surface rounded-lg border border-border p-6">
+            <h3 class="font-semibold text-lg mb-2">{principle.title}</h3>
+            <p class="text-text-muted">{principle.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Actions -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Actions You Can Take Today</h2>
+
+      <div class="bg-accent/10 rounded-lg p-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div>
+            <h3 class="font-semibold text-accent mb-3">Start Small</h3>
+            <ul class="space-y-2 text-text">
+              <li>• Introduce yourself to neighbors you don't know</li>
+              <li>• Exchange phone numbers for emergencies</li>
+              <li>• Learn who might need extra help (elderly, disabled, families)</li>
+              <li>• Share a meal or check in regularly</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-semibold text-accent mb-3">Build Networks</h3>
+            <ul class="space-y-2 text-text">
+              <li>• Create a neighborhood group chat or email list</li>
+              <li>• Map community resources and skills</li>
+              <li>• Connect with local mutual aid organizations</li>
+              <li>• Organize a regular neighborhood gathering</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Supporting Others -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Being an Effective Ally</h2>
+
+      <div class="bg-surface rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Listen First</h3>
+            <p class="text-text-muted">
+              Ask what support is actually wanted. Don't assume you know what's needed.
+              Respect the agency and expertise of those you're trying to help.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Show Up Consistently</h3>
+            <p class="text-text-muted">
+              One-time help is valuable, but sustained relationships matter more.
+              Commit to ongoing support rather than crisis-only involvement.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Use Your Privilege</h3>
+            <p class="text-text-muted">
+              If you have advantages — citizenship, language, connections, resources —
+              use them to support those who don't. Accompany people to appointments,
+              make phone calls, provide rides.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Protect Privacy</h3>
+            <p class="text-text-muted">
+              Never share information about someone's immigration status, location,
+              or situation without explicit permission. Safety depends on discretion.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Preparation -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Community Emergency Planning</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-warning-bg rounded-lg p-6">
+          <h3 class="font-semibold text-warning mb-3">Know Before a Crisis:</h3>
+          <ul class="space-y-2 text-text">
+            <li>• Who in your building/block might need help evacuating?</li>
+            <li>• Where is the nearest emergency shelter?</li>
+            <li>• Who has medical training in your community?</li>
+            <li>• What's the plan if communications go down?</li>
+            <li>• Where will you meet if you can't go home?</li>
+          </ul>
+        </div>
+
+        <div class="bg-info-bg rounded-lg p-6">
+          <h3 class="font-semibold text-info mb-3">Community Resources to Map:</h3>
+          <ul class="space-y-2 text-text">
+            <li>• People with generators or solar power</li>
+            <li>• People with trucks or large vehicles</li>
+            <li>• People with medical supplies or training</li>
+            <li>• People who speak multiple languages</li>
+            <li>• People with tools, skills, or extra space</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Organizations & Tools</h2>
+
+      <div class="prose max-w-none">
+        <ul>
+          <li><a href="https://www.mutualaid.wiki/" target="_blank" rel="noopener">Mutual Aid Hub</a> — Directory of mutual aid groups by location</li>
+          <li><a href="https://bigdoorbrigade.com/" target="_blank" rel="noopener">Big Door Brigade</a> — Resources for starting and running mutual aid projects</li>
+          <li><a href="https://www.unitedwedream.org/" target="_blank" rel="noopener">United We Dream</a> — Immigrant youth-led network with community resources</li>
+          <li><a href="https://www.ready.gov/community" target="_blank" rel="noopener">Ready.gov Community</a> — FEMA resources for community emergency planning</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

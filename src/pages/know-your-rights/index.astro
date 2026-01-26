@@ -1,0 +1,158 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
+import Callout from '../../components/Callout.astro';
+
+const guides = [
+  {
+    title: 'If Officers Come to Your Home',
+    description: 'Your rights at the door. When you must open, when you can refuse, and how to stay safe.',
+    href: '/know-your-rights/at-home/',
+    icon: '🏠',
+  },
+  {
+    title: 'In Public Spaces',
+    description: 'Your rights on the street, at work, or in your community. What to do if approached.',
+    href: '/know-your-rights/in-public/',
+    icon: '🚶',
+  },
+  {
+    title: 'If You\'re Arrested',
+    description: 'Your constitutional protections during arrest. The right to remain silent and to an attorney.',
+    href: '/know-your-rights/if-arrested/',
+    icon: '⚖️',
+  },
+  {
+    title: 'Witnessing an Arrest',
+    description: 'How to safely observe and document. What you can and cannot legally do as a bystander.',
+    href: '/know-your-rights/witnessing/',
+    icon: '👁️',
+  },
+];
+---
+
+<BaseLayout title="Know Your Rights" description="Understand your constitutional protections. What to do in various situations.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Know Your Rights</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Know Your Rights</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        The Constitution protects everyone in the United States, regardless of immigration status.
+        Understanding your rights is the first step to protecting yourself and your community.
+      </p>
+    </div>
+  </section>
+
+  <!-- Core Rights -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Constitutional Protections Apply to Everyone">
+        The Fourth and Fifth Amendments protect all people in the United States — citizens and non-citizens alike.
+        You have the right to remain silent and the right to refuse unreasonable searches.
+      </Callout>
+
+      <div class="mt-12">
+        <h2 class="text-2xl font-bold mb-6">Essential Rights</h2>
+
+        <div class="bg-surface rounded-lg border border-border overflow-hidden">
+          <div class="divide-y divide-border">
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Right to Remain Silent (5th Amendment)</h3>
+              <p class="text-text-muted">
+                You do not have to answer questions about where you were born, your immigration status,
+                or how you entered the country. You can simply say: "I choose to remain silent."
+              </p>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Right to Refuse Consent to Search (4th Amendment)</h3>
+              <p class="text-text-muted">
+                You have the right to refuse consent to a search of yourself, your car, or your home.
+                Say clearly: "I do not consent to a search."
+              </p>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Right to an Attorney</h3>
+              <p class="text-text-muted">
+                If you are arrested, you have the right to speak with an attorney before answering any questions.
+                Say: "I want to speak to a lawyer."
+              </p>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Right Not to Sign</h3>
+              <p class="text-text-muted">
+                You have the right to refuse to sign any documents you don't understand or that waive your rights.
+                Ask for an attorney to review any documents first.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Situation Guides -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Guides by Situation</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {guides.map((guide) => (
+          <Card
+            title={guide.title}
+            description={guide.description}
+            href={guide.href}
+            icon={guide.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Reference -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Phrases to Remember</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-accent/10 rounded-lg p-6">
+          <h3 class="font-semibold text-accent mb-3">To Exercise Your Rights:</h3>
+          <ul class="space-y-2 text-text">
+            <li>"I am exercising my right to remain silent."</li>
+            <li>"I do not consent to a search."</li>
+            <li>"I want to speak to a lawyer."</li>
+            <li>"Am I free to go?"</li>
+          </ul>
+        </div>
+
+        <div class="bg-warning-bg rounded-lg p-6">
+          <h3 class="font-semibold text-warning mb-3">Important Reminders:</h3>
+          <ul class="space-y-2 text-text">
+            <li>Stay calm and polite</li>
+            <li>Do not run or resist physically</li>
+            <li>Do not lie or provide false documents</li>
+            <li>Remember badge numbers and details</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Additional Resources</h2>
+
+      <div class="prose max-w-none">
+        <ul>
+          <li><a href="https://www.aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU Know Your Rights</a> — Comprehensive guides from the American Civil Liberties Union</li>
+          <li><a href="https://www.nilc.org/" target="_blank" rel="noopener">National Immigration Law Center</a> — Legal resources and "Know Your Rights" materials</li>
+          <li><a href="https://www.ilrc.org/red-cards" target="_blank" rel="noopener">Red Cards (ILRC)</a> — Printable cards in multiple languages to assert your rights</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,82 @@
+---
+const navItems = [
+  { label: 'Know Your Rights', href: '/know-your-rights/' },
+  { label: 'Take Action', href: '/take-action/' },
+  { label: 'Protect Democracy', href: '/protect-democracy/' },
+  { label: 'Community', href: '/community/' },
+  { label: 'About', href: '/about/' },
+];
+
+const currentPath = Astro.url.pathname;
+---
+
+<header class="bg-primary text-white sticky top-0 z-50">
+  <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="/" class="flex items-center space-x-2 text-white hover:no-underline">
+        <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+          <path d="M16 8v8l5.5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="font-semibold text-lg hidden sm:block">Civic Resilience Guide</span>
+        <span class="font-semibold text-lg sm:hidden">CRG</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center space-x-1">
+        {navItems.map((item) => (
+          <a
+            href={item.href}
+            class={`px-3 py-2 rounded-md text-sm font-medium transition-colors hover:no-underline ${
+              currentPath.startsWith(item.href)
+                ? 'bg-primary-light text-white'
+                : 'text-gray-200 hover:bg-primary-light hover:text-white'
+            }`}
+          >
+            {item.label}
+          </a>
+        ))}
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button
+        type="button"
+        class="md:hidden p-2 rounded-md text-gray-200 hover:bg-primary-light hover:text-white cursor-pointer"
+        aria-label="Open menu"
+        id="mobile-menu-button"
+      >
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation -->
+    <div class="hidden md:hidden pb-4" id="mobile-menu">
+      <div class="flex flex-col space-y-1">
+        {navItems.map((item) => (
+          <a
+            href={item.href}
+            class={`px-3 py-2 rounded-md text-base font-medium hover:no-underline ${
+              currentPath.startsWith(item.href)
+                ? 'bg-primary-light text-white'
+                : 'text-gray-200 hover:bg-primary-light hover:text-white'
+            }`}
+          >
+            {item.label}
+          </a>
+        ))}
+      </div>
+    </div>
+  </nav>
+</header>
+
+<script>
+  const button = document.getElementById('mobile-menu-button');
+  const menu = document.getElementById('mobile-menu');
+
+  button?.addEventListener('click', () => {
+    menu?.classList.toggle('hidden');
+  });
+</script>

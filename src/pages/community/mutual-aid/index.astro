@@ -1,0 +1,217 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Callout from '../../../components/Callout.astro';
+---
+
+<BaseLayout title="Mutual Aid Networks" description="Find or start a mutual aid group in your community. How neighbors help neighbors with food, housing, and support.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <a href="/community/" class="text-gray-300 hover:text-white hover:no-underline">Community</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Mutual Aid</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Mutual Aid Networks</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        Mutual aid is neighbors helping neighbors as equals. Learn how to find or start
+        a network in your community.
+      </p>
+    </div>
+  </section>
+
+  <!-- What Is Mutual Aid -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="What Is Mutual Aid?">
+        Mutual aid is reciprocal support among community members — not charity from above,
+        but solidarity among equals. It's based on the understanding that we all have
+        something to give and something we need.
+      </Callout>
+
+      <div class="mt-8">
+        <h2 class="text-2xl font-bold mb-6">Mutual Aid vs. Charity</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-accent/10 rounded-lg p-6">
+            <h3 class="font-semibold text-accent mb-3">Mutual Aid</h3>
+            <ul class="space-y-2 text-text text-sm">
+              <li>• Horizontal relationships (equals helping equals)</li>
+              <li>• Addresses root causes alongside immediate needs</li>
+              <li>• Builds community power and relationships</li>
+              <li>• Everyone gives and receives</li>
+              <li>• Community-led and democratic</li>
+            </ul>
+          </div>
+
+          <div class="bg-gray-100 rounded-lg p-6">
+            <h3 class="font-semibold text-gray-600 mb-3">Traditional Charity</h3>
+            <ul class="space-y-2 text-text-muted text-sm">
+              <li>• Vertical relationships (givers and receivers)</li>
+              <li>• Focuses on symptoms, not causes</li>
+              <li>• Can create dependency</li>
+              <li>• Clear separation of roles</li>
+              <li>• Often institution-led</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Find a Network -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Find a Network Near You</h2>
+
+      <div class="bg-white rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Online Directories</h3>
+            <ul class="text-text-muted space-y-1">
+              <li>• <a href="https://www.mutualaid.wiki/" target="_blank" rel="noopener" class="text-accent hover:underline">Mutual Aid Hub</a> — Searchable directory by location</li>
+              <li>• Search "[your city] mutual aid" on social media</li>
+              <li>• Check Facebook groups for local networks</li>
+            </ul>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Ask Around</h3>
+            <ul class="text-text-muted space-y-1">
+              <li>• Community centers and libraries</li>
+              <li>• Places of worship</li>
+              <li>• Local activist and advocacy groups</li>
+              <li>• Neighborhood associations</li>
+            </ul>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Types of Networks</h3>
+            <ul class="text-text-muted space-y-1">
+              <li>• <strong>Geographic:</strong> Neighborhood or city-based</li>
+              <li>• <strong>Identity-based:</strong> Serving specific communities</li>
+              <li>• <strong>Issue-based:</strong> Food, housing, healthcare, etc.</li>
+              <li>• <strong>Crisis-response:</strong> Formed for specific emergencies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Start Your Own -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Starting a Mutual Aid Network</h2>
+
+      <div class="space-y-4">
+        <div class="flex gap-4">
+          <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">1</div>
+          <div>
+            <h3 class="font-semibold mb-1">Start Small</h3>
+            <p class="text-text-muted">Begin with a few neighbors or friends. You don't need a formal organization to help each other.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">2</div>
+          <div>
+            <h3 class="font-semibold mb-1">Survey Needs and Offers</h3>
+            <p class="text-text-muted">Create a simple form asking what people need and what they can offer. This reveals your community's resources.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">3</div>
+          <div>
+            <h3 class="font-semibold mb-1">Set Up Communication</h3>
+            <p class="text-text-muted">Create a group chat, email list, or simple website. Make it easy for people to request and offer help.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">4</div>
+          <div>
+            <h3 class="font-semibold mb-1">Match Needs with Resources</h3>
+            <p class="text-text-muted">Connect people who need help with people who can provide it. This can be done informally or with coordinators.</p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center flex-shrink-0 font-bold">5</div>
+          <div>
+            <h3 class="font-semibold mb-1">Build Relationships</h3>
+            <p class="text-text-muted">The goal isn't just transactions but community. Hold gatherings, check in on each other, build trust.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Common Activities -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Common Mutual Aid Activities</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Basic Needs</h3>
+          <ul class="space-y-2 text-text-muted text-sm">
+            <li>• Food distribution and community fridges</li>
+            <li>• Grocery shopping for those who can't</li>
+            <li>• Bill payment assistance</li>
+            <li>• Housing support and tenant organizing</li>
+            <li>• Childcare sharing</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Services & Skills</h3>
+          <ul class="space-y-2 text-text-muted text-sm">
+            <li>• Transportation and rides</li>
+            <li>• Translation and interpretation</li>
+            <li>• Legal and tax help</li>
+            <li>• Tutoring and education</li>
+            <li>• Home repair and maintenance</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Health & Wellness</h3>
+          <ul class="space-y-2 text-text-muted text-sm">
+            <li>• Medicine pickup and delivery</li>
+            <li>• Wellness checks on isolated neighbors</li>
+            <li>• Mental health peer support</li>
+            <li>• PPE and health supply distribution</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Emergency Response</h3>
+          <ul class="space-y-2 text-text-muted text-sm">
+            <li>• Rapid response to ICE activity</li>
+            <li>• Disaster relief coordination</li>
+            <li>• Bail funds and legal support</li>
+            <li>• Accompaniment to appointments</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Resources</h2>
+
+      <div class="prose max-w-none">
+        <ul>
+          <li><a href="https://www.mutualaid.wiki/" target="_blank" rel="noopener">Mutual Aid Hub</a> — Directory and resources</li>
+          <li><a href="https://bigdoorbrigade.com/" target="_blank" rel="noopener">Big Door Brigade</a> — Guides for starting and running mutual aid</li>
+          <li><a href="https://mutualaiddisasterrelief.org/" target="_blank" rel="noopener">Mutual Aid Disaster Relief</a> — Resources for emergency response</li>
+          <li><em>Mutual Aid: Building Solidarity During This Crisis (and the Next)</em> by Dean Spade — Essential reading</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

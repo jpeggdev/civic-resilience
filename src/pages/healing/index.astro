@@ -1,0 +1,206 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
+import Callout from '../../components/Callout.astro';
+
+const topics = [
+  {
+    title: 'Difficult Conversations',
+    description: 'How to talk across political divides. Research-based techniques for dialogue that builds understanding.',
+    href: '/healing/conversations/',
+    icon: '💬',
+  },
+  {
+    title: 'Family & Relationships',
+    description: 'Navigating political disagreements with people you love. Setting boundaries while maintaining connections.',
+    href: '/healing/family/',
+    icon: '👨‍👩‍👧‍👦',
+  },
+  {
+    title: 'Community Reconciliation',
+    description: 'How communities heal after conflict. Models from restorative justice and peacebuilding.',
+    href: '/healing/reconciliation/',
+    icon: '🤝',
+  },
+  {
+    title: 'Self-Care for Activists',
+    description: 'Sustaining yourself for the long haul. Preventing burnout and maintaining hope.',
+    href: '/healing/self-care/',
+    icon: '🌱',
+  },
+];
+
+const principles = [
+  {
+    title: 'Curiosity Over Judgment',
+    description: 'Seek to understand why someone believes what they do before trying to change their mind.',
+  },
+  {
+    title: 'Separate People from Positions',
+    description: 'People are more than their political views. Look for shared values beneath disagreements.',
+  },
+  {
+    title: 'Listen to Understand',
+    description: 'Active listening means trying to understand, not just waiting for your turn to speak.',
+  },
+  {
+    title: 'Find Common Ground',
+    description: 'Start with shared concerns. Most people want safety, prosperity, and fairness — they disagree on how.',
+  },
+];
+---
+
+<BaseLayout title="Healing & Unity" description="Bridge-building across divides. How to have difficult conversations and work toward reconciliation.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Healing & Unity</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Healing & Unity</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        Democracy requires us to live together despite our differences. Building bridges
+        across divides is difficult but essential work.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Why This Matters">
+        Research shows that affective polarization — disliking people on the other side — has
+        increased dramatically, even as policy disagreements haven't changed as much. We often
+        misunderstand what the "other side" actually believes. Reducing this divide doesn't
+        require abandoning your values.
+      </Callout>
+    </div>
+  </section>
+
+  <!-- Topic Cards -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Topics</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {topics.map((topic) => (
+          <Card
+            title={topic.title}
+            description={topic.description}
+            href={topic.href}
+            icon={topic.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Principles for Bridge-Building</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {principles.map((principle) => (
+          <div class="bg-surface rounded-lg border border-border p-6">
+            <h3 class="font-semibold text-lg mb-2">{principle.title}</h3>
+            <p class="text-text-muted">{principle.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- What Research Shows -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">What Research Shows</h2>
+
+      <div class="bg-accent/10 rounded-lg p-6 mb-6">
+        <h3 class="font-semibold text-accent mb-4">Evidence-Based Insights:</h3>
+        <div class="space-y-4 text-text">
+          <div>
+            <p class="font-medium">We overestimate our differences</p>
+            <p class="text-text-muted text-sm">Studies show both sides significantly overestimate how extreme the other side is. Most Americans are more moderate than we think.</p>
+          </div>
+          <div>
+            <p class="font-medium">Contact reduces prejudice</p>
+            <p class="text-text-muted text-sm">Meaningful interaction with people different from us — especially working toward shared goals — reduces hostility and builds understanding.</p>
+          </div>
+          <div>
+            <p class="font-medium">Stories work better than facts</p>
+            <p class="text-text-muted text-sm">Personal narratives and experiences are more persuasive than statistics. Sharing your story and asking about theirs builds connection.</p>
+          </div>
+          <div>
+            <p class="font-medium">Moral reframing helps</p>
+            <p class="text-text-muted text-sm">Arguments are more persuasive when framed in the other person's moral values, not your own.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practical Tips -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Starting a Difficult Conversation</h2>
+
+      <div class="bg-surface rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">1. Choose the Right Moment</h3>
+            <p class="text-text-muted">
+              Avoid holidays, family gatherings, or when someone is stressed. Ask permission:
+              "I'd like to understand your perspective on X. Would you be open to talking about it?"
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">2. Ask Genuine Questions</h3>
+            <p class="text-text-muted">
+              "Help me understand..." or "What experiences led you to that view?" Show real
+              curiosity, not gotcha questions.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">3. Acknowledge Their Concerns</h3>
+            <p class="text-text-muted">
+              "I can see why that would worry you" or "That makes sense given what you've
+              experienced." Validation isn't agreement.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">4. Share Your Perspective Gently</h3>
+            <p class="text-text-muted">
+              Use "I" statements: "I worry about..." or "In my experience..." Avoid accusations
+              or generalizations about "people like you."
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">5. Know When to Stop</h3>
+            <p class="text-text-muted">
+              It's okay to say "I think we see this differently, and that's okay" and change
+              the subject. Not every conversation needs to reach agreement.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Organizations & Resources</h2>
+
+      <div class="prose max-w-none">
+        <ul>
+          <li><a href="https://braverangels.org/" target="_blank" rel="noopener">Braver Angels</a> — Workshops bringing red and blue Americans together</li>
+          <li><a href="https://livingroomconversations.org/" target="_blank" rel="noopener">Living Room Conversations</a> — Guides for structured dialogue across differences</li>
+          <li><a href="https://www.moreincommon.com/" target="_blank" rel="noopener">More in Common</a> — Research on polarization and the "exhausted majority"</li>
+          <li><a href="https://thewholestory.solutionsjournalism.org/" target="_blank" rel="noopener">Solutions Journalism</a> — Reporting on what's working to bridge divides</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,211 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
+import Callout from '../../components/Callout.astro';
+
+const methods = [
+  {
+    title: 'Contact Representatives',
+    description: 'How to effectively reach elected officials. Phone calls, emails, and in-person meetings that make a difference.',
+    href: '/take-action/contact-reps/',
+    icon: '📞',
+  },
+  {
+    title: 'Attend Town Halls',
+    description: 'Make your voice heard at public meetings. How to prepare, participate, and follow up effectively.',
+    href: '/take-action/town-halls/',
+    icon: '🏛️',
+  },
+  {
+    title: 'Join Local Organizations',
+    description: 'Find and connect with community groups in your area. Civic organizations, advocacy groups, and mutual aid networks.',
+    href: '/take-action/organizations/',
+    icon: '🤝',
+  },
+  {
+    title: 'Peaceful Assembly',
+    description: 'Your rights to protest and demonstrate. Legal guidelines, safety tips, and effective practices.',
+    href: '/take-action/peaceful-assembly/',
+    icon: '✊',
+  },
+];
+
+---
+
+<BaseLayout title="Take Action" description="Learn proven principles of effective civic engagement. What works, what doesn't, and how to make a difference safely.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Take Action</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Take Action</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        Effective civic engagement is based on research, not impulse. Learn the proven methods
+        that create real change while keeping you and your community safe.
+      </p>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Evidence-Based Engagement">
+        The methods on this page are based on decades of academic research into what actually works
+        in civic movements. Effective action is strategic, sustained, and nonviolent.
+      </Callout>
+
+      <div class="mt-12">
+        <h2 class="text-2xl font-bold mb-6">The Science of Effective Movements</h2>
+        <p class="text-text-muted mb-6">
+          Harvard researcher Erica Chenoweth studied over 300 campaigns from 1900-2006 and found clear
+          patterns in what makes movements succeed. The key factors aren't passion or righteousness —
+          they're strategy, broad participation, and nonviolent discipline.
+        </p>
+
+        <div class="bg-surface rounded-lg border border-border overflow-hidden">
+          <div class="divide-y divide-border">
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Participation Matters More Than Tactics</h3>
+              <p class="text-text-muted">
+                Large, diverse participation is the strongest predictor of success. Movements succeed when
+                they attract people who wouldn't normally consider themselves activists — moderates, professionals,
+                older people, and those from varied backgrounds.
+              </p>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Nonviolence Builds Broader Coalitions</h3>
+              <p class="text-text-muted">
+                Violence shrinks movements by raising barriers to participation. Most people won't join
+                something that puts them at physical or legal risk. Nonviolent movements attract more
+                participants and maintain moral authority.
+              </p>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Sustained Pressure Beats Single Events</h3>
+              <p class="text-text-muted">
+                One march or one viral moment rarely changes anything. Successful movements maintain
+                pressure over months and years through varied tactics — protests, boycotts, lobbying,
+                elections, and daily actions.
+              </p>
+            </div>
+            <div class="p-6">
+              <h3 class="font-semibold text-lg mb-2">Defections from Power Matter</h3>
+              <p class="text-text-muted">
+                Movements succeed when they convince members of the existing power structure — security forces,
+                bureaucrats, business leaders — to stop supporting the status quo. Nonviolent discipline
+                makes these defections more likely.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methods of Engagement -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Ways to Get Involved</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {methods.map((method) => (
+          <Card
+            title={method.title}
+            description={method.description}
+            href={method.href}
+            icon={method.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Effective Advocacy -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Principles of Effective Advocacy</h2>
+
+      <div class="bg-surface rounded-lg border border-border overflow-hidden">
+        <div class="divide-y divide-border">
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Be Specific</h3>
+            <p class="text-text-muted">
+              Vague complaints are easy to ignore. Focus on specific policies, bills, or actions.
+              "Vote no on HB 1234" is more effective than "protect our rights."
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Be Persistent</h3>
+            <p class="text-text-muted">
+              One call matters. Repeated engagement over time matters more. Build relationships
+              with staffers and show up consistently at town halls and meetings.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Be Local</h3>
+            <p class="text-text-muted">
+              Local elected officials are often more responsive than national ones. School boards,
+              city councils, and state legislators can have enormous impact on daily life.
+            </p>
+          </div>
+          <div class="p-6">
+            <h3 class="font-semibold text-lg mb-2">Build Coalitions</h3>
+            <p class="text-text-muted">
+              Diverse coalitions are more powerful. Work with people who share your goals,
+              even if you disagree on other issues. Movements succeed when they expand.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safety Guidelines -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Staying Safe</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-accent/10 rounded-lg p-6">
+          <h3 class="font-semibold text-accent mb-3">At Public Events:</h3>
+          <ul class="space-y-2 text-text">
+            <li>Know your exits and have a buddy</li>
+            <li>Keep your phone charged</li>
+            <li>Bring water and any necessary medications</li>
+            <li>Write emergency contacts on your arm</li>
+            <li>Know the legal observer hotline</li>
+          </ul>
+        </div>
+
+        <div class="bg-warning-bg rounded-lg p-6">
+          <h3 class="font-semibold text-warning mb-3">Digital Security:</h3>
+          <ul class="space-y-2 text-text">
+            <li>Use encrypted messaging (Signal)</li>
+            <li>Disable facial recognition unlock at protests</li>
+            <li>Consider a burner phone for sensitive activities</li>
+            <li>Be mindful of what you post online</li>
+            <li>Review your privacy settings regularly</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Further Reading</h2>
+
+      <div class="prose max-w-none">
+        <ul>
+          <li><a href="https://www.aeinstein.org/" target="_blank" rel="noopener">Albert Einstein Institution</a> — Research on strategic nonviolent conflict</li>
+          <li><a href="https://www.nonviolent-conflict.org/" target="_blank" rel="noopener">International Center on Nonviolent Conflict</a> — Educational resources on civil resistance</li>
+          <li><a href="https://indivisible.org/guide" target="_blank" rel="noopener">Indivisible Guide</a> — Practical guide to engaging with elected officials</li>
+          <li><a href="https://www.eff.org/issues/protesters" target="_blank" rel="noopener">EFF Protester Rights</a> — Digital security for activists</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

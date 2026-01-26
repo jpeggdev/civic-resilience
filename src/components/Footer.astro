@@ -1,0 +1,78 @@
+---
+const currentYear = new Date().getFullYear();
+
+const resourceLinks = [
+  { label: 'Know Your Rights', href: '/know-your-rights/' },
+  { label: 'Take Action', href: '/take-action/' },
+  { label: 'Protect Democracy', href: '/protect-democracy/' },
+  { label: 'Community Resources', href: '/community/' },
+  { label: 'Healing & Unity', href: '/healing/' },
+];
+
+const aboutLinks = [
+  { label: 'About This Guide', href: '/about/' },
+  { label: 'Our Sources', href: '/about/sources/' },
+  { label: 'Contact', href: '/about/contact/' },
+  { label: 'Support This Resource', href: '/support/' },
+];
+---
+
+<footer class="bg-primary text-white mt-auto">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+      <!-- Brand -->
+      <div class="col-span-1 md:col-span-2">
+        <a href="/" class="flex items-center space-x-2 text-white hover:no-underline mb-4">
+          <svg class="w-8 h-8" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="14" stroke="currentColor" stroke-width="2"/>
+            <path d="M16 8v8l5.5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="font-semibold text-lg">Civic Resilience Guide</span>
+        </a>
+        <p class="text-gray-300 text-sm max-w-md">
+          A nonpartisan resource to help citizens understand their rights, protect their communities,
+          and participate in democracy. Free for everyone.
+        </p>
+      </div>
+
+      <!-- Resources -->
+      <div>
+        <h3 class="font-semibold text-sm uppercase tracking-wider mb-4">Resources</h3>
+        <ul class="space-y-2">
+          {resourceLinks.map((link) => (
+            <li>
+              <a href={link.href} class="text-gray-300 hover:text-white text-sm hover:no-underline">
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- About -->
+      <div>
+        <h3 class="font-semibold text-sm uppercase tracking-wider mb-4">About</h3>
+        <ul class="space-y-2">
+          {aboutLinks.map((link) => (
+            <li>
+              <a href={link.href} class="text-gray-300 hover:text-white text-sm hover:no-underline">
+                {link.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-primary-light mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center">
+      <p class="text-gray-400 text-sm">
+        &copy; {currentYear} Civic Resilience Guide. Information provided for educational purposes.
+      </p>
+      <div class="flex space-x-4 mt-4 sm:mt-0">
+        <a href="/privacy/" class="text-gray-400 hover:text-white text-sm hover:no-underline">Privacy</a>
+        <a href="/terms/" class="text-gray-400 hover:text-white text-sm hover:no-underline">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>

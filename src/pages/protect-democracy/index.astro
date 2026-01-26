@@ -1,0 +1,246 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Card from '../../components/Card.astro';
+import Callout from '../../components/Callout.astro';
+
+const topics = [
+  {
+    title: 'Constitutional Checks',
+    description: 'How the separation of powers works. The roles of Congress, courts, and states in checking executive power.',
+    href: '/protect-democracy/checks-balances/',
+    icon: '⚖️',
+  },
+  {
+    title: 'Election Protection',
+    description: 'How to protect voting rights. Poll watching, election monitoring, and reporting irregularities.',
+    href: '/protect-democracy/elections/',
+    icon: '🗳️',
+  },
+  {
+    title: 'Legal Pathways',
+    description: 'How courts and legal advocacy work. Understanding lawsuits, injunctions, and constitutional challenges.',
+    href: '/protect-democracy/legal-pathways/',
+    icon: '📜',
+  },
+  {
+    title: 'Free Press',
+    description: 'Why independent journalism matters. How to support local news and identify reliable sources.',
+    href: '/protect-democracy/free-press/',
+    icon: '📰',
+  },
+];
+
+const institutions = [
+  {
+    name: 'Congress',
+    role: 'Makes laws, controls spending, confirms appointments, conducts oversight, can impeach',
+    check: 'Can override vetoes, subpoena witnesses, refuse to fund programs',
+  },
+  {
+    name: 'Federal Courts',
+    role: 'Interprets laws, reviews constitutionality, protects individual rights',
+    check: 'Can block unconstitutional actions, issue injunctions, rule laws invalid',
+  },
+  {
+    name: 'State Governments',
+    role: 'Run elections, maintain own laws, provide services, command National Guard',
+    check: 'Can refuse to cooperate with federal overreach, protect state residents',
+  },
+  {
+    name: 'Free Press',
+    role: 'Informs public, investigates wrongdoing, holds power accountable',
+    check: 'Can expose corruption, shape public opinion, preserve historical record',
+  },
+];
+---
+
+<BaseLayout title="Protect Democracy" description="Constitutional checks, legal pathways, and election protection. How institutions work and how citizens can support them.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Protect Democracy</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Protect Democracy</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        Democratic institutions don't protect themselves — citizens do. Understanding how
+        checks and balances work helps you support them effectively.
+      </p>
+    </div>
+  </section>
+
+  <!-- How Democracy Works -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Democracy Requires Active Participation">
+        Constitutional protections work because citizens, officials, and institutions
+        actively maintain them. When people understand and engage with these systems,
+        they become more resilient.
+      </Callout>
+
+      <div class="mt-12">
+        <h2 class="text-2xl font-bold mb-6">Checks and Balances</h2>
+        <p class="text-text-muted mb-6">
+          The U.S. Constitution distributes power across multiple institutions specifically
+          to prevent any single branch from becoming too powerful. Each institution has
+          tools to check the others.
+        </p>
+
+        <div class="bg-surface rounded-lg border border-border overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full">
+              <thead class="bg-primary/5">
+                <tr>
+                  <th class="text-left p-4 font-semibold">Institution</th>
+                  <th class="text-left p-4 font-semibold">Role</th>
+                  <th class="text-left p-4 font-semibold">How It Checks Power</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-border">
+                {institutions.map((inst) => (
+                  <tr>
+                    <td class="p-4 font-medium">{inst.name}</td>
+                    <td class="p-4 text-text-muted">{inst.role}</td>
+                    <td class="p-4 text-text-muted">{inst.check}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Topic Cards -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Key Topics</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        {topics.map((topic) => (
+          <Card
+            title={topic.title}
+            description={topic.description}
+            href={topic.href}
+            icon={topic.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- What Citizens Can Do -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">What You Can Do</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-4">Support Institutions</h3>
+          <ul class="space-y-3 text-text-muted">
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Subscribe to quality local and national journalism
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Donate to legal organizations defending civil liberties
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Thank officials who uphold their oaths
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Volunteer as a poll worker or election observer
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-4">Stay Informed</h3>
+          <ul class="space-y-3 text-text-muted">
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Follow court cases affecting civil liberties
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Track your representatives' votes
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Understand your state's election laws
+            </li>
+            <li class="flex items-start">
+              <svg class="w-5 h-5 mr-2 text-accent flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+              </svg>
+              Learn to identify misinformation
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Warning Signs -->
+  <section class="bg-surface py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Democratic Resilience</h2>
+
+      <div class="bg-warning-bg rounded-lg p-6 mb-6">
+        <h3 class="font-semibold text-warning mb-3">Scholars identify these as warning signs:</h3>
+        <ul class="space-y-2 text-text">
+          <li>• Attacks on the legitimacy of elections</li>
+          <li>• Weakening of independent media</li>
+          <li>• Politicization of law enforcement and courts</li>
+          <li>• Undermining of civil service institutions</li>
+          <li>• Demonization of political opponents as enemies</li>
+        </ul>
+        <p class="mt-4 text-sm text-text-muted">
+          Source: Steven Levitsky and Daniel Ziblatt, "How Democracies Die"
+        </p>
+      </div>
+
+      <p class="text-text-muted">
+        Recognizing these patterns early allows citizens to respond before democratic erosion
+        becomes irreversible. History shows that democracies are most resilient when citizens
+        actively defend norms and institutions, even when their preferred party holds power.
+      </p>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Organizations & Resources</h2>
+
+      <div class="prose max-w-none">
+        <ul>
+          <li><a href="https://protectdemocracy.org/" target="_blank" rel="noopener">Protect Democracy</a> — Nonpartisan organization fighting authoritarianism</li>
+          <li><a href="https://www.brennancenter.org/" target="_blank" rel="noopener">Brennan Center for Justice</a> — Research and advocacy on democracy and justice</li>
+          <li><a href="https://www.commoncause.org/" target="_blank" rel="noopener">Common Cause</a> — Holding power accountable through civic engagement</li>
+          <li><a href="https://www.lwv.org/" target="_blank" rel="noopener">League of Women Voters</a> — Voter education and election protection</li>
+          <li><a href="https://www.facingsouth.org/" target="_blank" rel="noopener">Facing South</a> — Investigative journalism on democracy in the South</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

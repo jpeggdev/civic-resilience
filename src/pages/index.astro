@@ -1,0 +1,181 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Card from '../components/Card.astro';
+import Callout from '../components/Callout.astro';
+
+const sections = [
+  {
+    title: 'Know Your Rights',
+    description: 'Understand your constitutional protections. What to do if officers come to your home, in public, or if you witness an arrest.',
+    href: '/know-your-rights/',
+    icon: '⚖️',
+  },
+  {
+    title: 'Take Action',
+    description: 'Learn proven principles of effective civic engagement. What works, what doesn\'t, and how to make a difference safely.',
+    href: '/take-action/',
+    icon: '✊',
+  },
+  {
+    title: 'Protect Democracy',
+    description: 'Constitutional checks, legal pathways, and election protection. How institutions work and how citizens can support them.',
+    href: '/protect-democracy/',
+    icon: '🏛️',
+  },
+  {
+    title: 'Community Resources',
+    description: 'Mutual aid networks, rapid response guides, and ways to support your neighbors and community.',
+    href: '/community/',
+    icon: '🤝',
+  },
+  {
+    title: 'Healing & Unity',
+    description: 'Bridge-building across divides. How to have difficult conversations and work toward reconciliation.',
+    href: '/healing/',
+    icon: '💚',
+  },
+  {
+    title: 'Current Situation',
+    description: 'Verified information about current events. What we know, what\'s disputed, and ongoing developments.',
+    href: '/situation/',
+    icon: '📰',
+  },
+];
+
+const stats = [
+  { value: '3.5%', label: 'Participation threshold for successful movements' },
+  { value: '2x', label: 'Success rate of nonviolent vs violent movements' },
+  { value: '198', label: 'Documented methods of nonviolent action' },
+];
+---
+
+<BaseLayout title="Home">
+  <!-- Hero Section -->
+  <section class="bg-primary text-white py-16 md:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-5xl font-bold text-white mb-6">
+          Know Your Rights.<br />
+          Protect Your Community.
+        </h1>
+        <p class="text-xl text-gray-200 mb-8">
+          A nonpartisan resource for citizens who want to understand their constitutional rights,
+          engage effectively in democracy, and support their communities — without violence.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a
+            href="/know-your-rights/"
+            class="inline-flex items-center justify-center px-6 py-3 bg-accent hover:bg-accent-light text-white font-medium rounded-lg transition-colors hover:no-underline"
+          >
+            Find Resources
+            <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <a
+            href="/take-action/"
+            class="inline-flex items-center justify-center px-6 py-3 bg-white/10 hover:bg-white/20 text-white font-medium rounded-lg transition-colors hover:no-underline"
+          >
+            How to Help
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="bg-surface border-b border-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+        {stats.map((stat) => (
+          <div>
+            <div class="text-3xl font-bold text-accent mb-1">{stat.value}</div>
+            <div class="text-text-muted text-sm">{stat.label}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content Grid -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl font-bold mb-4">What Would You Like to Know?</h2>
+        <p class="text-text-muted max-w-2xl mx-auto">
+          This guide is organized to help you quickly find the information you need.
+          All content is researched, sourced, and free to use.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {sections.map((section) => (
+          <Card
+            title={section.title}
+            description={section.description}
+            href={section.href}
+            icon={section.icon}
+          />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Section -->
+  <section class="bg-surface py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-2xl font-bold mb-4">About This Resource</h2>
+        <p class="text-text-muted mb-6">
+          This guide is based on academic research, legal expertise, and guidance from civil liberties
+          organizations. It is nonpartisan and designed to be useful for all Americans regardless of
+          political affiliation.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 text-sm text-text-muted">
+          <span class="flex items-center">
+            <svg class="w-5 h-5 mr-1 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Research-based
+          </span>
+          <span class="flex items-center">
+            <svg class="w-5 h-5 mr-1 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Nonpartisan
+          </span>
+          <span class="flex items-center">
+            <svg class="w-5 h-5 mr-1 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Free for everyone
+          </span>
+          <span class="flex items-center">
+            <svg class="w-5 h-5 mr-1 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Regularly updated
+          </span>
+        </div>
+        <a
+          href="/about/"
+          class="inline-flex items-center mt-6 text-accent hover:underline"
+        >
+          Learn more about our sources and methodology
+          <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Stay Informed">
+        This guide is regularly updated as situations evolve. Bookmark this page and check back for the latest information and resources.
+      </Callout>
+    </div>
+  </section>
+</BaseLayout>

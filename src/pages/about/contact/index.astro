@@ -1,0 +1,127 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Callout from '../../../components/Callout.astro';
+---
+
+<BaseLayout title="Contact Us" description="Get in touch with questions, corrections, or suggestions for the Civic Resilience Guide.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <a href="/about/" class="text-gray-300 hover:text-white hover:no-underline">About</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>Contact</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Contact Us</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        We welcome feedback, corrections, and suggestions that help improve this resource.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="We Read Everything">
+        While we can't respond to every message individually, we read all feedback and
+        use it to improve the guide. Thank you for helping make this resource better.
+      </Callout>
+
+      <div class="mt-8 space-y-8">
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h2 class="text-xl font-bold mb-4">Send Us Feedback</h2>
+          <p class="text-text-muted mb-4">
+            For corrections, suggestions, or general feedback:
+          </p>
+          <p class="text-lg">
+            <a href="mailto:feedback@civic-resilience.com" class="text-accent hover:underline">
+              feedback@civic-resilience.com
+            </a>
+          </p>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h2 class="text-xl font-bold mb-4">Report Errors</h2>
+          <p class="text-text-muted mb-4">
+            If you find factual errors, broken links, or outdated information:
+          </p>
+          <p class="text-lg">
+            <a href="mailto:corrections@civic-resilience.com" class="text-accent hover:underline">
+              corrections@civic-resilience.com
+            </a>
+          </p>
+          <p class="text-text-muted text-sm mt-2">
+            Please include the page URL and specific information that needs correction.
+          </p>
+        </div>
+
+        <div class="bg-surface rounded-lg border border-border p-6">
+          <h2 class="text-xl font-bold mb-4">Media Inquiries</h2>
+          <p class="text-text-muted mb-4">
+            For press and media requests:
+          </p>
+          <p class="text-lg">
+            <a href="mailto:press@civic-resilience.com" class="text-accent hover:underline">
+              press@civic-resilience.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What We Can't Help With -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">What We Can't Help With</h2>
+
+      <div class="bg-warning-bg rounded-lg p-6">
+        <ul class="space-y-3 text-text">
+          <li>
+            <strong>Legal advice:</strong> We can't provide legal advice or representation.
+            If you need legal help, please contact a licensed attorney or one of the
+            <a href="/about/sources/" class="text-accent hover:underline">legal organizations we reference</a>.
+          </li>
+          <li>
+            <strong>Emergency situations:</strong> If you're in immediate danger, call 911.
+            For immigration emergencies, contact a rapid response network or attorney.
+          </li>
+          <li>
+            <strong>Individual case assistance:</strong> We can't help with specific personal
+            situations, but we try to provide resources that can.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contribute -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Want to Contribute?</h2>
+
+      <div class="bg-surface rounded-lg border border-border p-6">
+        <p class="text-text-muted mb-4">
+          If you're an expert in any of the areas we cover and would like to contribute
+          content or review existing material, we'd love to hear from you.
+        </p>
+        <p class="text-text-muted">
+          We're particularly interested in hearing from:
+        </p>
+        <ul class="text-text-muted mt-2 space-y-1">
+          <li>• Constitutional and immigration attorneys</li>
+          <li>• Researchers studying democracy, movements, or civic engagement</li>
+          <li>• Experienced community organizers</li>
+          <li>• Journalists covering civil liberties</li>
+        </ul>
+        <p class="mt-4">
+          <a href="mailto:contribute@civic-resilience.com" class="text-accent hover:underline">
+            contribute@civic-resilience.com
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

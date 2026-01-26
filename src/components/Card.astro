@@ -1,0 +1,33 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  href: string;
+  icon?: string;
+}
+
+const { title, description, href, icon } = Astro.props;
+---
+
+<a
+  href={href}
+  class="block bg-surface border border-border rounded-lg p-6 hover:shadow-lg hover:border-accent transition-all duration-200 cursor-pointer hover:no-underline group"
+>
+  {icon && (
+    <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-accent/20 transition-colors">
+      <span class="text-2xl" role="img" aria-hidden="true">{icon}</span>
+    </div>
+  )}
+  <h3 class="text-lg font-semibold text-primary mb-2 group-hover:text-accent transition-colors">
+    {title}
+  </h3>
+  <p class="text-text-muted text-sm">
+    {description}
+  </p>
+  <span class="inline-flex items-center text-accent text-sm font-medium mt-4">
+    Learn more
+    <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+    </svg>
+  </span>
+</a>

@@ -1,0 +1,117 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Callout from '../../components/Callout.astro';
+---
+
+<BaseLayout title="Support This Resource" description="Help keep the Civic Resilience Guide free and available for everyone.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">Support This Resource</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        The Civic Resilience Guide is free for everyone. Your support helps us maintain
+        and expand this resource.
+      </p>
+    </div>
+  </section>
+
+  <!-- Our Commitment -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="info" title="Always Free">
+        We believe civic information should never be behind a paywall. This guide will
+        always be free to access. Support helps us keep it that way while improving
+        and expanding the content.
+      </Callout>
+    </div>
+  </section>
+
+  <!-- Ways to Support -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Ways to Support</h2>
+
+      <div class="space-y-6">
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Share the Guide</h3>
+          <p class="text-text-muted">
+            The most valuable thing you can do is share this resource with people who need it.
+            Share on social media, send to friends and family, post in community groups.
+            Information is only useful if people can find it.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Provide Feedback</h3>
+          <p class="text-text-muted">
+            Help us improve by reporting errors, suggesting additions, and sharing what's
+            useful. Your feedback directly shapes how we develop this resource.
+            <a href="/about/contact/" class="text-accent hover:underline">Contact us</a>.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Donate</h3>
+          <p class="text-text-muted mb-4">
+            Financial contributions help cover hosting costs, research time, and content
+            development. Any amount helps.
+          </p>
+          <p class="text-text-muted text-sm">
+            <em>Donation links coming soon. In the meantime, consider donating directly to
+            the organizations we reference — ACLU, NILC, Brennan Center, and others doing
+            this work on the ground.</em>
+          </p>
+        </div>
+
+        <div class="bg-white rounded-lg border border-border p-6">
+          <h3 class="font-semibold text-lg mb-3">Contribute Expertise</h3>
+          <p class="text-text-muted">
+            If you're an attorney, researcher, organizer, or expert in areas we cover,
+            we welcome contributions. Review content for accuracy, suggest improvements,
+            or help develop new sections.
+            <a href="mailto:contribute@civic-resilience.com" class="text-accent hover:underline">Get in touch</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support the Organizations -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Support the Organizations Doing This Work</h2>
+
+      <p class="text-text-muted mb-6">
+        The organizations we cite are on the front lines defending civil liberties and
+        supporting communities. Consider supporting them directly:
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="https://www.aclu.org/donate" target="_blank" rel="noopener" class="bg-surface rounded-lg border border-border p-4 hover:border-accent transition-colors">
+          <h3 class="font-semibold">ACLU</h3>
+          <p class="text-text-muted text-sm">Defending civil liberties</p>
+        </a>
+        <a href="https://www.nilc.org/donate/" target="_blank" rel="noopener" class="bg-surface rounded-lg border border-border p-4 hover:border-accent transition-colors">
+          <h3 class="font-semibold">NILC</h3>
+          <p class="text-text-muted text-sm">Immigrant rights</p>
+        </a>
+        <a href="https://www.brennancenter.org/support-brennan-center" target="_blank" rel="noopener" class="bg-surface rounded-lg border border-border p-4 hover:border-accent transition-colors">
+          <h3 class="font-semibold">Brennan Center</h3>
+          <p class="text-text-muted text-sm">Democracy and justice</p>
+        </a>
+        <a href="https://protectdemocracy.org/donate/" target="_blank" rel="noopener" class="bg-surface rounded-lg border border-border p-4 hover:border-accent transition-colors">
+          <h3 class="font-semibold">Protect Democracy</h3>
+          <p class="text-text-muted text-sm">Anti-authoritarianism</p>
+        </a>
+        <a href="https://www.lwv.org/donate" target="_blank" rel="noopener" class="bg-surface rounded-lg border border-border p-4 hover:border-accent transition-colors">
+          <h3 class="font-semibold">League of Women Voters</h3>
+          <p class="text-text-muted text-sm">Voter education</p>
+        </a>
+        <a href="https://www.propublica.org/donate" target="_blank" rel="noopener" class="bg-surface rounded-lg border border-border p-4 hover:border-accent transition-colors">
+          <h3 class="font-semibold">ProPublica</h3>
+          <p class="text-text-muted text-sm">Investigative journalism</p>
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

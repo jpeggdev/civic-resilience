@@ -1,0 +1,156 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Callout from '../../components/Callout.astro';
+---
+
+<BaseLayout title="About" description="About the Civic Resilience Guide - our mission, sources, and methodology.">
+  <!-- Page Header -->
+  <section class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-sm mb-4">
+        <a href="/" class="text-gray-300 hover:text-white hover:no-underline">Home</a>
+        <span class="mx-2 text-gray-400">/</span>
+        <span>About</span>
+      </nav>
+      <h1 class="text-3xl md:text-4xl font-bold text-white mb-4">About This Guide</h1>
+      <p class="text-xl text-gray-200 max-w-3xl">
+        A nonpartisan resource built on research, designed for everyone.
+      </p>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Our Mission</h2>
+      <div class="prose max-w-none">
+        <p>
+          The Civic Resilience Guide exists to provide clear, accurate, and actionable information
+          to help people understand their rights, protect their communities, and participate
+          effectively in democracy.
+        </p>
+        <p>
+          We believe that informed citizens are essential to a functioning democracy. This guide
+          is designed to be useful for all Americans regardless of political affiliation,
+          immigration status, or background.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Principles -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Our Principles</h2>
+
+      <div class="space-y-6">
+        <div class="flex gap-4">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">Research-Based</h3>
+            <p class="text-text-muted">
+              All information is drawn from academic research, legal expertise, and guidance from
+              established civil liberties organizations. We cite our sources.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">Nonpartisan</h3>
+            <p class="text-text-muted">
+              We present information without partisan framing. Constitutional rights and civic
+              engagement belong to all Americans, regardless of political affiliation.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">Nonviolent</h3>
+            <p class="text-text-muted">
+              We emphasize nonviolent approaches because research consistently shows they are
+              more effective and lead to better outcomes for democracy.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex gap-4">
+          <div class="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center flex-shrink-0">
+            <svg class="w-6 h-6 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-semibold text-lg mb-1">Free for Everyone</h3>
+            <p class="text-text-muted">
+              All content is freely available. We believe civic information should never be
+              behind a paywall.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Our Sources</h2>
+      <div class="prose max-w-none">
+        <p>This guide draws on research and guidance from:</p>
+        <ul>
+          <li><strong>Academic Research:</strong> Erica Chenoweth (Harvard), Gene Sharp, Jonathan Haidt, and peer-reviewed studies on nonviolent movements and civic engagement</li>
+          <li><strong>Civil Liberties Organizations:</strong> ACLU, National Immigration Law Center, Immigrant Legal Resource Center</li>
+          <li><strong>Democracy Organizations:</strong> Brennan Center for Justice, Freedom House, Human Rights Watch</li>
+          <li><strong>Nonviolence Research:</strong> International Center on Nonviolent Conflict, Waging Nonviolence</li>
+          <li><strong>Legal Resources:</strong> National Lawyers Guild, state bar associations</li>
+        </ul>
+        <p>
+          All claims are sourced. You can find specific citations within each guide section.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Disclaimer -->
+  <section class="bg-surface py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <Callout type="warning" title="Important Disclaimer">
+        This guide provides general educational information, not legal advice. Laws vary by
+        jurisdiction and situation. For specific legal questions, consult a licensed attorney
+        in your area.
+      </Callout>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="py-12">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl font-bold mb-6">Contact</h2>
+      <div class="prose max-w-none">
+        <p>
+          Have questions, corrections, or suggestions? We welcome feedback that helps
+          improve this resource for everyone.
+        </p>
+        <p>
+          <a href="/about/contact/">Contact us</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
